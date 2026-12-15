@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90mm" height="40mm" viewBox="0 0 90 40">
+<text x="10" y="20" font-family="Arial" font-size="4">SERVICE DOOR - ORION rev-A</text>
+<text x="10" y="27" font-family="Arial" font-size="4">BOOT DIP: 010 eMMC PRODUCTION | 101 SD | 001 QSPI | 000 USB-DFU</text>
+<text x="10" y="34" font-family="Arial" font-size="4">microSD and nano-SIM insert toward the -X board edge</text>
+<text x="10" y="41" font-family="Arial" font-size="4">CR2032 battery: + side up; replace with board unpowered</text>
+</svg>

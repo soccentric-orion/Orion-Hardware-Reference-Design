@@ -1,0 +1,21 @@
+Part,Qty,Material/Process,Finish,Source
+Bezel,1,6063-T5 extrusion + CNC or ADC12 die-cast,"Black anodise / powder, masked bonding face",make
+MidFrame,1,"SECC 1.0 / 5052 2.0 sheet, laser + bend",Zinc-plate / clear chromate,make
+RearCover,1,ADC12 die-cast + CNC finished windows/pedestals,"Natural + powder RAL 7016 visible faces, masked thermal/bond faces",make
+ServiceDoor,1,"5052 1.5 mm, laser + bend",Powder RAL 7016,make
+LightPipes,1,Clear PC rod D2.0 x3,Polished ends,make
+PanelClamp,6,Zinc die-cast + M4 stainless screw,As-cast / passivated,make
+7 inch 1024x600 MIPI DSI display + PCAP + 3 mm cover glass bonded sub-assembly,1,supplier assembly to our drawing (panel MPN fixed in EE docs/panel.md),Display house,purchased
+Panel gasket EPDM/silicone 3 x 6 mm vulcanised ring,1,"custom die-cut, 40 Shore 00 / closed-cell silicone",Custom,purchased
+Conductive gasket strip (rear cover to bezel),1,Chomerics SOFT-SHIELD 5000 class,Parker Chomerics,purchased
+VHB 4991 1.5 mm die-cut frame + DOWSIL 3145 silicone bead,1,3M 4991 / Dow DOWSIL 3145,3M / Dow,purchased
+Thermal gap pads 1.0 / 1.5 / 2.0 mm >= 3 W/mK,5,Bergquist TGP 3000 class,Bergquist,purchased
+Standoff PEM SO-M3-5,6,PEM SO-M3-5,PEM,purchased
+Speaker 1 W 8 ohm 28 mm IP65 membrane,1,PUI AS02808PR-WR-R (or equivalent),PUI Audio,purchased
+Panel clamps (screw clamp 0.5 N m) with M4 screw,6,generic HMI panel clamp,Weidmueller / generic,purchased
+"Dust caps RJ45 x2, USB-A x2, USB-C x1",5,silicone dust caps,supplier,purchased
+"Screws M3 x 8 A2 (rear cover x8), M3 x 6 (mid-frame x6), M3 x 6 board (x6), serrated washers x4, plain washers x2",26,ISO 14581 / DIN 125 A2,Bossard,purchased
+Screws M2.5 captive (service door x4),4,ISO 14581 M2.5 x 8 A2,Bossard,purchased
+"Labels 3M 7871 (rear rating, door label)",2,3M 7871,3M,purchased
+Wi-Fi dipole RP-SMA + U.FL-RP-SMA bulkhead cable 150 mm (FULL),1,per Murata 1DX approved antenna list,supplier,FULL
+LTE antennas SMA + U.FL-SMA cables (FULL),2,per Quectel EM05-G approved list,supplier,FULL

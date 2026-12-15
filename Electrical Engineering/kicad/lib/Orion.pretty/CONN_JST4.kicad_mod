@@ -1,0 +1,112 @@
+(footprint "CONN_JST4"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "6a1ac06c-c24c-481f-baa4-c3a41366de1a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "CONN_JST4"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "6cfaf576-801f-4cbf-a737-30d2394f956f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "442c318d-3fe1-4525-a432-1cd74bb158d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "34c7f5fd-6f58-42cb-92a0-ca1f7919eec1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3.15 -2.15)
+		(end 3.15 2.15)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e82df590-a88d-418b-bc45-c04c5798c0bc")
+	)
+	(fp_rect
+		(start -3 -2)
+		(end 3 2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f989367c-232a-4f60-af4d-d85467e99854")
+	)
+	(pad "1" smd rect
+		(at -2 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "4d375ada-7973-44b1-8468-715316bb6175")
+	)
+	(pad "2" smd rect
+		(at -0.666666 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d95690a5-9aa7-43c7-be3b-b387828e6d25")
+	)
+	(pad "3" smd rect
+		(at 0.666666 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "0e79bb9c-b176-4d9d-a297-3cdba7042137")
+	)
+	(pad "4" smd rect
+		(at 2 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "b7867179-d114-4c5d-bfbe-fd2030f4a5c0")
+	)
+	(embedded_fonts no)
+	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_JST4.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

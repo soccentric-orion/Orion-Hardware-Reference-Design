@@ -1,0 +1,7 @@
+rail,count,package,value,note
+VDD,2,0402,100nF,AN5031 per-ball group summary
+VDD_DDR,1,0402,100nF,DDR supply decoupling
+V3V3S,1,0402,100nF,storage supply decoupling
+VDD_USB,1,0402,100nF,USB PHY supply
+VDD_SD,1,0402,100nF,SD card supply
+VDD_PLL,1,0402,100nF,PLL ferrite output

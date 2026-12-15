@@ -1,0 +1,36 @@
+ERC report (2026-12-15T21:54:49, Encoding UTF8)
+Report includes: Errors
+
+***** Sheet /
+
+***** Sheet /8.1  Power_In/
+
+***** Sheet /8.2  PMIC/
+
+***** Sheet /8.3  SoC_Power/
+
+***** Sheet /8.4  SoC_Clocks_Boot_Debug/
+
+***** Sheet /8.5  DDR/
+
+***** Sheet /8.6  Storage/
+
+***** Sheet /8.7  Ethernet/
+
+***** Sheet /8.8  USB/
+
+***** Sheet /8.9  Display_Touch_Audio/
+
+***** Sheet /8.10  Comms/
+
+***** Sheet /8.11  M4_IO/
+
+***** Sheet /8.12  Wireless_Security/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

@@ -1,0 +1,175 @@
+# soccentric-orion — EE/ME interface contract (single source of truth for geometry)
+# Product: Orion rev-A 7" panel HMI / gateway, STM32MP157FAA3 chip-down (LFBGA448, 18 x 18 mm).
+# Units mm. Origin = PCB lower-left corner in the KiCad TOP view, bottom face Z = 0.
+# The board sits behind the display. Its TOP (component) side faces the REAR cover; its BOTTOM side faces
+# the display. KiCad top view = view from the rear of the product (so KiCad +X runs right-to-left as the
+# operator sees it from the front). +Y = up when panel-mounted. +Z = toward the rear cover.
+# Schema 2 (third-party review 2026-12-08): every placed item has a size and a height; every wall opening
+# carries its body, its mating plug and its cut-out; the service door, light pipes, antennas, pedestals and
+# the board-edge-to-wall gap are first-class fields, so the ME reads them and never retypes them.
+schema_version: 2
+product: Orion
+revision: A
+temperature:                     # ONE set of numbers; the packs and the label quote these
+  operating_ambient_c: [-20, 50] # enclosure ambient at power level L2 (internal dissipation <= 18.0 W), limited by the display and the fanless thermal model
+  full_load_ambient_max_c: 40    # power level L3 = design maximum 24.6 W internal (every port at its limit, LTE TX, backlight 100 %)
+  power_levels_internal_w: {L2: 18.0, L3: 24.6}
+  storage_c: [-30, 70]
+  mpu_junction_c: [-40, 125]     # STM32MP157FAA3 suffix 3; internal check, not a product rating
+  display_c: [-20, 70]
+board:
+  width: 176.0                 # X
+  height: 110.0                # Y
+  thickness: 1.6
+  layers: 8
+  corner_radius: 2.0
+  component_height_max_top: 18.0       # rear cover inner face at 20.0 above PCB top: 2.0 air above the tallest part
+  component_height_max_bottom: 2.5     # 5.0 gap to the display mid-frame
+  min_web: 1.5                         # minimum metal between two wall openings after clearance
+mounting_holes:   # M3 into the mid-frame standoffs (PEM SO-M3-5), plated, M3x6 A2
+  # H1-H4: net GND_CHASSIS, serrated washers; bond network R_BOND1-4 (1 MOhm) || C_BOND1-4 (10 nF 2 kV) fitted on all four.
+  # H5/H6: net GND, plain washers (signal-ground stiffening points; they must not create a second chassis bond).
+  - {ref: H1, x: 4.0,   y: 4.0,   drill: 3.2, pad: 6.0, net: GND_CHASSIS, keepout_radius: 4.0, washer: serrated}
+  - {ref: H2, x: 172.0, y: 4.0,   drill: 3.2, pad: 6.0, net: GND_CHASSIS, keepout_radius: 4.0, washer: serrated}
+  - {ref: H3, x: 4.0,   y: 106.0, drill: 3.2, pad: 6.0, net: GND_CHASSIS, keepout_radius: 4.0, washer: serrated}
+  - {ref: H4, x: 172.0, y: 106.0, drill: 3.2, pad: 6.0, net: GND_CHASSIS, keepout_radius: 4.0, washer: serrated}
+  - {ref: H5, x: 60.0,  y: 55.0,  drill: 3.2, pad: 6.0, net: GND, keepout_radius: 4.0, washer: plain}
+  - {ref: H6, x: 140.0, y: 55.0,  drill: 3.2, pad: 6.0, net: GND, keepout_radius: 4.0, washer: plain}
+enclosure_reference:
+  concept: "IP65-front panel HMI: aluminium FRONT BEZEL (cover glass + PCAP bonded, panel gasket) -> DISPLAY (7\" 1024x600 MIPI DSI) -> steel/alu MID-FRAME (display carrier, board standoffs, EMI plane) -> BOARD -> aluminium REAR COVER (heatsink pedestals for the SoC/PMIC/DDR/5 V buck/M.2, connector windows in the top and bottom walls, service door, light pipes, antenna bulkheads)"
+  pcb_bottom_z_above_midframe: 5.0
+  rear_cover_inner_z_above_pcb_top: 20.0
+  board_edge_to_wall: 2.0                # every side; the ME reads this, never retypes it (ISS-007)
+  wall_t: 2.5                            # die-cast side/rear wall
+  rear_inner: {w: 180.0, h: 114.0}       # = board + 2 x board_edge_to_wall
+  body: {w: 185.0, h: 119.0}             # = rear_inner + 2 x wall_t
+  panel_cutout: {w: 187.0, h: 121.0, tol: "+1/0", corner_r: 3.0, note: "body + 2 x 1.0 clearance; bezel outer 204 x 150 (lip overlap 8.5 / 14.5 per side at the worst case centring 0.5 mm: >= 6); panel thickness 1-6 mm; 6 clamps"}
+  opening_clearance: 0.30                # per side; every window is CNC-finished after the die-cast (ME rule D, machined metal)
+  ip: {front: IP65, rear: "IP20 with all ports mated or capped (12.5 mm sphere; dust caps supplied for J_ETH1/2, J_USBA, J_SVC; terminal plugs fitted)"}
+  vesa: none                              # option deleted (DV-5): 2.5 mm die-cast wall cannot hold M4 inserts; panel-mount only
+display:
+  type: "7.0 in TFT IPS 1024x600, MIPI DSI 2-lane, LED backlight 500 cd/m2 min, -20..70 C operating; panel MPN, FPC pinout and LED string are fixed in docs/panel.md at phase 2 (EE 1.6 shortlist) ⚠"
+  outline: {w: 165.0, h: 100.0, t: 5.5}
+  active_area: {w: 154.2, h: 85.9}
+  fpc_tail: {connector_ref: J_DSI, side: bottom, x: 88.0, y: 20.0, note: "panel FPC bends around the mid-frame slot into J_DSI on the board BOTTOM side; slot in the mid-frame at the same XY"}
+  touch: {type: "PCAP glass-glass bonded to 3 mm chemically strengthened cover glass, I2C controller (Goodix GT911 / Ilitek ILI2511 class, fixed with the panel) ⚠", fpc_connector_ref: J_TP, side: bottom, x: 120.0, y: 20.0}
+terminals:
+  # Right-angle pluggable headers, plug enters parallel to the board from the wall side. x_start = centre of pin 1.
+  # body_w = pins x pitch + 1.0 (header = plug width); body_d = depth into the board; cutout = max(body, plug) + 2 x 0.30.
+  # All body/plug dimensions are the Phoenix drawings' values ⚠ (verified at phase 2 per EE 5.1); the checker enforces cutout >= body + 0.6.
+  top:    # Y = 110 edge, exits the rear cover TOP wall
+    - {ref: J_232, x_start: 10.85,  pitch: 3.5, pins: [RS232_TX, RS232_RX, RS232_RTS, RS232_CTS, GND], body_w: 18.5, body_d: 8.6, body_h: 9.0, plug_h: 11.5, cutout_w: 19.1, cutout_h: 12.1, cutout_z0: -0.3, mpn: "Phoenix Contact MC 1,5/ 5-G-3,5 + plug ⚠", label: "RS-232"}
+    - {ref: J_CAN, x_start: 31.55,  pitch: 3.5, pins: [CAN1_H, CAN1_L, GND_ISO1, CAN2_H, CAN2_L, GND_ISO2], body_w: 22.0, body_d: 8.6, body_h: 9.0, plug_h: 11.5, cutout_w: 22.6, cutout_h: 12.1, cutout_z0: -0.3, mpn: "Phoenix Contact MC 1,5/ 6-G-3,5 + plug ⚠", label: "CAN-FD 1-2 (isolated)"}
+    - {ref: J_485, x_start: 55.75,  pitch: 3.5, pins: [RS485_1A, RS485_1B, GND_ISO3, RS485_2A, RS485_2B, GND_ISO4], body_w: 22.0, body_d: 8.6, body_h: 9.0, plug_h: 11.5, cutout_w: 22.6, cutout_h: 12.1, cutout_z0: -0.3, mpn: "Phoenix Contact MC 1,5/ 6-G-3,5 + plug ⚠", label: "RS-485 1-2 (isolated)"}
+    - {ref: J_DI,  x_start: 79.95,  pitch: 3.5, pins: [DI1, DI2, DI3, DI4, DI5, DI6, DI7, DI8, COM], body_w: 32.5, body_d: 8.6, body_h: 9.0, plug_h: 11.5, cutout_w: 33.1, cutout_h: 12.1, cutout_z0: -0.3, mpn: "Phoenix Contact MC 1,5/ 9-G-3,5 + plug ⚠", label: "DI 1-8 (24 V Type 1/3, isolated, M4)"}
+    - {ref: J_DO,  x_start: 114.65, pitch: 3.5, pins: [DO1, DO2, DO3, DO4, 24V_IO, "0V_IO"], body_w: 22.0, body_d: 8.6, body_h: 9.0, plug_h: 11.5, cutout_w: 22.6, cutout_h: 12.1, cutout_z0: -0.3, mpn: "Phoenix Contact MC 1,5/ 6-G-3,5 + plug ⚠", label: "DO 1-4 (24 V 0.5 A, isolated, M4)"}
+    - {ref: J_AIO, x_start: 138.85, pitch: 3.5, pins: [AI1+, AI1-, AI2+, AI2-, AO1, AGND, AO2, AGND], body_w: 29.0, body_d: 8.6, body_h: 9.0, plug_h: 11.5, cutout_w: 29.6, cutout_h: 12.1, cutout_z0: -0.3, mpn: "Phoenix Contact MC 1,5/ 8-G-3,5 + plug ⚠", label: "AI 1-2 / AO 1-2 (0-10 V / 4-20 mA, M4)"}
+  bottom: # Y = 0 edge, exits the rear cover BOTTOM wall
+    - {ref: J_PWR, x_start: 11.5,   pitch: 5.08, pins: [24V, "0V", FE], body_w: 16.24, body_d: 10.5, body_h: 11.0, plug_h: 14.0, cutout_w: 16.84, cutout_h: 14.6, cutout_z0: -0.3, mpn: "Phoenix Contact MSTBA 2,5/3-G-5,08 (angled header; order no. 1757271, orientation per COMBICON naming ⚠) + MSTB plug", label: "24 V DC ONLY (no AC)"}
+    - {ref: J_ENC, x_start: 29.15,  pitch: 3.5, pins: [ENC_A+, ENC_A-, ENC_B+, ENC_B-, ENC_Z+, ENC_Z-, 5V_ENC, GND], body_w: 29.0, body_d: 8.6, body_h: 9.0, plug_h: 11.5, cutout_w: 29.6, cutout_h: 12.1, cutout_z0: -0.3, mpn: "Phoenix Contact MC 1,5/ 8-G-3,5 + plug ⚠", label: "ENCODER (RS-422, M4)"}
+edge_connectors:
+  # Right-angle parts at the bottom edge (Y = 0), mating face at Y = -overhang. x = body centre.
+  # width/height = receptacle body; plug_w/plug_h = the mated plug that must pass the wall; cutout >= max(body, plug) + 0.60.
+  - {ref: J_ETH1, desc: "GbE (DP83867IR, RGMII, IEEE 1588), RJ45 magjack with LEDs driven by the PHY LED_0/LED_1", mpn: "Würth 7499111121A ⚠ (1000BASE-T, tab-down magjack)", x: 66.4,  width: 16.0, height: 13.5, body_d: 21.0, overhang: 2.0, plug_w: 12.0, plug_h: 14.0, cutout_w: 16.6, cutout_h: 14.6, cutout_z0: -0.3, label: "ETH1"}
+  - {ref: J_ETH2, desc: "10/100/1000 via USB (LAN7800-I on the USBH hub), RJ45 magjack with LEDs driven by the LAN7800 LED pins", mpn: "Würth 7499111121A ⚠ (same as J_ETH1)", x: 84.6, width: 16.0, height: 13.5, body_d: 21.0, overhang: 2.0, plug_w: 12.0, plug_h: 14.0, cutout_w: 16.6, cutout_h: 14.6, cutout_z0: -0.3, label: "ETH2"}
+  - {ref: J_USBA, desc: "Dual stacked USB-A 2.0 host (USB2514B hub ports 1-2), 0.5 A each", mpn: "Würth 61400826021 ⚠ (stacked type A)", x: 102.1, width: 14.5, height: 15.6, body_d: 17.0, overhang: 1.5, plug_w: 12.4, plug_h: 15.6, cutout_w: 15.1, cutout_h: 16.2, cutout_z0: -0.3, label: "USB"}
+  - {ref: J_SVC,  desc: "Service USB-C 2.0 (USB2422 hub: FT4232H + STM32 OTG HS device for DFU); the mated plug overmould (12.35 x 6.5) sets the window because the receptacle is recessed behind the wall", mpn: "GCT USB4105-GF-A ⚠", x: 120.0, width: 9.0, height: 3.3, body_d: 7.4, overhang: 0.5, plug_w: 12.4, plug_h: 6.5, cutout_w: 13.4, cutout_h: 7.4, cutout_z0: -2.1, label: "SERVICE"}
+  - {ref: SW_RST, desc: "Reset (NRST), right-angle tact, actuator recessed 1.0 mm behind the board edge; reached with a 2.0 mm pin through the wall hole", mpn: "C&K PTS645VH39-2 ⚠ (right-angle)", x: 131.7, width: 6.0, height: 3.5, body_d: 4.5, overhang: -1.0, plug_w: 0.0, plug_h: 0.0, cutout_w: 2.5, cutout_h: 2.5, cutout_z0: 0.0, access: {hole_d: 2.5, pin_d: 2.0, depth: 5.5, travel: 0.25}, label: "RST"}
+  - {ref: SW_REC, desc: "Recovery button (PA15, gpiochip0 line 15, active low), same mounting as SW_RST", mpn: "C&K PTS645VH39-2 ⚠", x: 140.0, width: 6.0, height: 3.5, body_d: 4.5, overhang: -1.0, plug_w: 0.0, plug_h: 0.0, cutout_w: 2.5, cutout_h: 2.5, cutout_z0: 0.0, access: {hole_d: 2.5, pin_d: 2.0, depth: 5.5, travel: 0.25}, label: "REC"}
+service_door:
+  # TOP side under a screwed door in the rear face. J_SD, J_SIM, SW_BOOT and BT1 live here (J_SD moved from the edge, DV-4).
+  opening: {x1: 124.0, y1: 12.0, x2: 170.0, y2: 46.0}
+  plate:   {cx: 147.0, cy: 29.0, w: 54.0, h: 46.0, t: 1.5}
+  screws:  {thread: M2.5, boss_d: 5.0, boss_height_limit_below: 12.0, positions: [[129.0, 9.0], [165.0, 9.0], [129.0, 49.0], [165.0, 49.0]]}
+  finger_clear: 1.0
+  items:
+    - {ref: SW_BOOT, desc: "3-pos DIP BOOT0/1/2. Production setting 0-1-0 = eMMC (label on the door); 1-0-1 = SD; 0-0-1 = QSPI NOR; 0-0-0 = serial/DFU", mpn: "C&K TDA03H0SB1 ⚠", x: 152.0, y: 18.0, size: [9.0, 7.0], height: 2.5}
+    - {ref: J_SIM,  desc: "nano-SIM push-push for the M.2 LTE module (FULL); card inserted along -X", mpn: "Molex 104224-0820 ⚠", x: 137.0, y: 20.0, size: [12.9, 13.6], height: 1.4, variant: FULL, card_axis: "-x", card_travel: 3.0}
+    - {ref: J_SD,   desc: "microSD push-push (SDMMC1: SD boot / update); card inserted along -X", mpn: "Hirose DM3AT-SF-PEJM5 ⚠ (push-push, top mount)", x: 137.0, y: 36.0, size: [14.9, 15.0], height: 1.9, card_axis: "-x", card_travel: 3.0}
+    - {ref: BT1,    desc: "CR2032 holder (RTC VBAT)", mpn: "Keystone 3034 ⚠", x: 158.0, y: 35.0, size: [22.0, 21.0], height: 4.2}
+leds:   # side-view LEDs at the bottom edge, seen through light pipes in the rear cover bottom wall
+  light_pipe: {od: 2.0, hole_d: 2.1, z_above_pcb_top: 1.0, pitch_min: 4.0, web_min: 1.5}
+  items:
+    - {ref: LED_PWR, x: 150.0, y: 1.0, size: [3.2, 1.6], color: green, function: "3V3 present"}
+    - {ref: LED_SYS, x: 154.0, y: 1.0, size: [3.2, 1.6], color: red,   function: "PA13 (gpiochip0 line 13): system LED / ROM BOOTFAILN"}
+    - {ref: LED_M4,  x: 158.0, y: 1.0, size: [3.2, 1.6], color: blue,  function: "M4 heartbeat (PA14, M4-owned GPIO)"}
+bulkheads:   # antenna holes in the rear cover LEFT wall (board x < 0), Z measured above the PCB top
+  left_wall:
+    - {ref: ANT_WIFI_BH,     y: 68.0, hole_d: 6.5, z: 10.0, type: "RP-SMA, D-flat", variant: FULL}
+    - {ref: ANT_LTE_MAIN_BH, y: 80.0, hole_d: 6.5, z: 10.0, type: "SMA", variant: FULL}
+    - {ref: ANT_LTE_DIV_BH,  y: 89.0, hole_d: 6.5, z: 10.0, type: "SMA", variant: FULL}
+  web_min: 1.5
+internal_parts:
+  # Top side unless stated. size = [x, y] footprint of the body incl. leads; height above the PCB surface.
+  # The list covers every placed item that the contract needs (heat, domains, door, wall features). Passives are placed by the EE.
+  - {ref: U_SOC,   side: top, x: 88.0,  y: 60.0, size: [18.0, 18.0], height: 1.4, note: "STM32MP157FAA3 LFBGA448 18 x 18"}
+  - {ref: U_DDR1,  side: top, x: 105.0, y: 60.0, size: [9.0, 13.0],  height: 1.2}
+  - {ref: U_DDR2,  side: top, x: 115.0, y: 60.0, size: [9.0, 13.0],  height: 1.2}
+  - {ref: U_EMMC,  side: top, x: 128.0, y: 62.0, size: [11.5, 13.0], height: 1.2}
+  - {ref: U_NOR,   side: top, x: 131.0, y: 50.0, size: [8.0, 6.0],   height: 0.8}
+  - {ref: U_PMIC,  side: top, x: 62.0,  y: 40.0, size: [6.0, 6.0],   height: 0.9}
+  - {ref: L_PMIC,  side: top, x: 71.0,  y: 40.0, size: [10.0, 14.0], height: 3.0, note: "BUCK1-4 inductors"}
+  - {ref: U_V3P,   side: top, x: 50.0,  y: 46.0, size: [10.0, 10.0], height: 3.0, note: "TPS62133 + inductor: V3V3P 3 A"}
+  - {ref: U_M2PWR, side: top, x: 36.0,  y: 38.0, size: [14.0, 12.0], height: 4.5, variant: FULL, note: "LMR33630 + inductor: +3V3_LTE from the protected 24 V"}
+  - {ref: U_5V,    side: top, x: 18.0,  y: 38.0, size: [16.0, 14.0], height: 5.2, note: "LM61460 + inductor: +5V 6 A"}
+  - {ref: U_EF,    side: top, x: 14.0,  y: 22.0, size: [5.0, 6.4],   height: 1.2}
+  - {ref: D_TVS,   side: top, x: 14.0,  y: 14.5, size: [8.0, 6.6],   height: 2.5}
+  - {ref: C_HOLD1, side: top, x: 27.5,  y: 22.0, size: [12.5, 12.5], height: 16.0}
+  - {ref: C_HOLD2, side: top, x: 40.5,  y: 22.0, size: [12.5, 12.5], height: 16.0}
+  - {ref: C_HOLD3, side: top, x: 53.5,  y: 30.0, size: [12.5, 12.5], height: 16.0}
+  - {ref: U_PHY,   side: top, x: 66.4,  y: 27.0, size: [7.0, 7.0],   height: 0.9}
+  - {ref: U_LAN2,  side: top, x: 84.6,  y: 27.0, size: [7.0, 7.0],   height: 0.9}
+  - {ref: U_HUB4,  side: top, x: 106.0, y: 32.0, size: [6.0, 6.0],   height: 0.9}
+  - {ref: U_HUB2,  side: top, x: 116.0, y: 14.0, size: [4.0, 4.0],   height: 0.8}
+  - {ref: U_FT,    side: top, x: 115.0, y: 24.0, size: [9.0, 9.0],   height: 0.9}
+  - {ref: J_BL,    side: top, x: 100.0, y: 26.0, size: [5.0, 3.0],   height: 3.0, note: "backlight 2-pin; top side is allowed here: the mid-frame slot keep-out applies to the BOTTOM side only"}
+  - {ref: J_JTAG,  side: top, x: 150.0, y: 60.0, size: [9.0, 5.4],   height: 6.0, note: "10-pin Cortex (DNP in STD and FULL)"}
+  - {ref: J_TC,    side: top, x: 162.0, y: 60.0, size: [10.0, 4.5],  height: 0.1, note: "TC2050-IDC-NL pads, fitted"}
+  - {ref: J_EXP,   side: top, x: 160.0, y: 80.0, size: [5.0, 14.0],  height: 8.5, note: "2x10 1.27 mm, vertical"}
+  - {ref: BZ1,     side: top, x: 140.0, y: 78.0, size: [11.0, 11.0], height: 5.0}
+  - {ref: U_CODEC, side: top, x: 113.0, y: 76.0, size: [5.0, 5.0],   height: 0.9}
+  - {ref: U_AMP,   side: top, x: 121.0, y: 76.0, size: [3.0, 3.0],   height: 0.8}
+  - {ref: J_SPK,   side: top, x: 128.0, y: 76.0, size: [5.0, 4.0],   height: 4.0, note: "placed beside the audio parts, below the field-I/O zone (y < 87)"}
+  - {ref: J_TAMP,  side: top, x: 108.0, y: 75.0, size: [3.0, 5.0],   height: 3.0, note: "tamper input PC13 (TAMP_IN1): 2-pin 1.25 mm"}
+  - {ref: J_CAM,   side: top, x: 96.0,  y: 80.0, size: [16.0, 4.0],  height: 2.0, variant: FULL, note: "DCMI 24-pin 0.5 mm FPC"}
+  - {ref: U_TPM,   side: top, x: 84.0,  y: 80.0, size: [5.0, 5.0],   height: 0.9, variant: FULL, note: "SLB9673 (I2C)"}
+  - {ref: J_M2,    side: top, x: 14.6,  y: 71.5, size: [4.2, 22.4],  height: 4.2, variant: FULL, note: "M.2 B-key 3042 socket; the module lies along +X"}
+  - {ref: J_M2_SO, side: top, x: 53.5,  y: 71.5, size: [5.0, 5.0],   height: 4.2, variant: FULL, note: "module standoff"}
+  - {ref: U_WIFI,  side: top, x: 9.0,   y: 52.0, size: [7.4, 7.4],   height: 1.0, variant: FULL}
+  - {ref: ANT_WIFI, side: top, x: 6.0,  y: 68.0, size: [3.0, 3.0],   height: 2.5, variant: FULL, note: "U.FL to the left-wall RP-SMA bulkhead"}
+  - {ref: U_232,   side: top, x: 18.0,  y: 95.0, size: [5.0, 6.4],   height: 1.2}
+  - {ref: U_CAN1,  side: top, x: 34.0,  y: 95.0, size: [10.3, 10.3], height: 2.7, note: "ISOW1044 isolated CAN-FD; barrier inside the package"}
+  - {ref: U_CAN2,  side: top, x: 46.3,  y: 95.0, size: [10.3, 10.3], height: 2.7}
+  - {ref: U_485_1, side: top, x: 58.6,  y: 94.5, size: [10.3, 12.8], height: 2.7, note: "ADM2587E SOIC-20W rotated"}
+  - {ref: U_485_2, side: top, x: 70.9,  y: 94.5, size: [10.3, 12.8], height: 2.7}
+  - {ref: U_ISOF1, side: top, x: 83.0,  y: 95.0, size: [10.3, 10.3], height: 2.7, note: "ISO7741"}
+  - {ref: U_ISOF2, side: top, x: 95.3,  y: 95.0, size: [10.3, 10.3], height: 2.7, note: "ISO7742"}
+  - {ref: U_DI,    side: top, x: 105.0, y: 95.0, size: [5.0, 5.0],   height: 0.9, note: "MAX22190"}
+  - {ref: U_DO,    side: top, x: 112.5, y: 95.0, size: [5.0, 5.0],   height: 1.0, note: "TPS274160B"}
+  - {ref: U_FLDPWR, side: top, x: 120.0, y: 95.0, size: [5.0, 6.2],  height: 1.7, note: "LM5017"}
+  - {ref: L_FLD,   side: top, x: 129.0, y: 95.0, size: [7.0, 7.0],   height: 4.0}
+  - {ref: U_AO1,   side: top, x: 143.0, y: 95.0, size: [6.4, 7.8],   height: 1.2, note: "DAC8760"}
+  - {ref: U_AO2,   side: top, x: 152.0, y: 95.0, size: [6.4, 7.8],   height: 1.2}
+  - {ref: U_AIBUF, side: top, x: 160.0, y: 93.0, size: [6.0, 5.0],   height: 1.7, note: "OPA2197"}
+  - {ref: U_REF,   side: top, x: 164.0, y: 98.0, size: [3.0, 3.0],   height: 1.1, note: "REF5025"}
+  - {ref: J_DSI,   side: bottom, x: 88.0,  y: 20.0, size: [25.5, 4.0], height: 1.5, note: "display FPC (40-pin 0.5 mm class; pinout fixed with the panel ⚠)"}
+  - {ref: J_TP,    side: bottom, x: 120.0, y: 20.0, size: [8.0, 3.0],  height: 1.2, note: "touch FPC 6-pin 0.5 mm"}
+heat_sources:
+  # part_h = body height; pad_t = uncompressed gap pad; compression = fraction; pedestal_h = rear_cover_inner(20.0) - part_h - pad_t x (1 - compression)
+  - {ref: U_SOC,   x: 88.0,  y: 60.0, size_x: 18, size_y: 18, w_typ: 1.0, w_max: 2.0, part_h: 1.4, pad_t: 1.0, compression: 0.30, pedestal_h: 17.9, note: "LFBGA448 18x18"}
+  - {ref: U_PMIC,  x: 62.0,  y: 40.0, size_x: 6,  size_y: 6,  w_typ: 0.4, w_max: 0.7, part_h: 0.9, pad_t: 1.5, compression: 0.30, pedestal_h: 18.05}
+  - {ref: U_DDR,   x: 110.0, y: 60.0, size_x: 20, size_y: 22, w_typ: 0.5, w_max: 0.9, part_h: 1.2, pad_t: 1.5, compression: 0.30, pedestal_h: 17.75, note: "two DDR3L x16 under one pedestal"}
+  - {ref: U_5V,    x: 18.0,  y: 38.0, size_x: 16, size_y: 14, w_typ: 0.8, w_max: 2.2, part_h: 5.2, pad_t: 2.0, compression: 0.30, pedestal_h: 13.4, note: "LM61460 + inductor"}
+  - {ref: M2_MODULE, x: 34.0, y: 71.5, size_x: 42, size_y: 30, w_typ: 0.3, w_max: 2.5, part_h: 6.5, pad_t: 1.5, compression: 0.30, pedestal_h: 12.45, variant: FULL, note: "LTE module (FULL) on the J_M2 socket; thermal pad to the rear cover"}
+  - {ref: BACKLIGHT, x: 88.0, y: 55.0, size_x: 165, size_y: 100, w_typ: 2.5, w_max: 3.4, note: "in the display, conducted into the mid-frame and bezel (front path)"}
+height_limit_zones:   # top-side zones where something hangs from the rear cover
+  - {name: "Speaker pocket (28 mm, 4 mm deep)", rect: [136.0, 64.0, 164.0, 92.0], max_height: 13.0}
+keepouts:
+  - {name: "Isolated CAN/RS-485 domains", side: both, shape: rect, x1: 28.4, y1: 87.0, x2: 76.6, y2: 110.0, members: [J_CAN, J_485, U_CAN1, U_CAN2, U_485_1, U_485_2]}
+  - {name: "Field DI/DO isolated domain", side: both, shape: rect, x1: 76.8, y1: 87.0, x2: 135.0, y2: 110.0, members: [J_DI, J_DO, U_ISOF1, U_ISOF2, U_DI, U_DO, U_FLDPWR, L_FLD]}
+  - {name: "Analog AI/AO quiet zone", side: both, shape: rect, x1: 135.2, y1: 87.0, x2: 167.6, y2: 110.0, members: [J_AIO, U_AO1, U_AO2, U_AIBUF, U_REF]}
+  - {name: "Mid-frame FPC slot (no other bottom parts)", side: bottom, shape: rect, x1: 74.0, y1: 12.0, x2: 130.0, y2: 28.0, members: [J_DSI, J_TP], note: "J_DSI and J_TP only"}
+  - {name: "Wi-Fi U.FL + cable path to the rear-cover left wall", side: top, shape: rect, x1: 2.0, y1: 60.0, x2: 12.0, y2: 76.0, members: [ANT_WIFI]}
+  - {name: "LTE coax path from the module U.FL jacks to the left-wall bulkheads (no parts)", side: top, shape: rect, x1: 2.0, y1: 76.0, x2: 12.0, y2: 88.0, members: []}
+  - {name: "M.2 module envelope (FULL, parts under it <= 3 mm: none placed)", side: top, shape: rect, x1: 12.4, y1: 56.5, x2: 56.0, y2: 86.5, members: [J_M2, J_M2_SO]}
+  - {name: "Service-door opening", side: top, shape: rect, x1: 124.0, y1: 12.0, x2: 170.0, y2: 46.0, members: [SW_BOOT, J_SIM, J_SD, BT1]}

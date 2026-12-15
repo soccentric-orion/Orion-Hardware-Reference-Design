@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<text x="10" y="20" font-family="Arial" font-size="4">PART: bezel (Bezel)</text>
+<text x="10" y="27" font-family="Arial" font-size="4">MATERIAL/PROCESS: 6063-T5 extrusion/CNC or ADC12 die-cast, black anodise/powder</text>
+<text x="10" y="34" font-family="Arial" font-size="4">ORION rev-A ENCLOSURE DRAWING</text>
+<text x="10" y="41" font-family="Arial" font-size="4">Overall body 185.0 x 119.0 x 47.1 mm (bezel 204.0 x 150.0 x 6.0)</text>
+<text x="10" y="48" font-family="Arial" font-size="4">Board 176.0 x 110.0 x 1.6; edge-to-wall 2.0 every side</text>
+<text x="10" y="55" font-family="Arial" font-size="4">Panel cut-out 187.0 x 121.0 +1/0, corner R <= 3.0, panel 1-6 mm</text>
+<text x="10" y="62" font-family="Arial" font-size="4">Rear inner face Z 36.6; PCB bottom Z 15.0; PCB top Z 16.6; mid-frame Z 8.5</text>
+<text x="10" y="69" font-family="Arial" font-size="4">General tolerance ISO 2768-mK; edge break 0.2-0.5 mm; deburr all edges</text>
+<text x="10" y="76" font-family="Arial" font-size="4">IP65 front (gasket compression 25-35%); IP20 rear with ports mated or capped</text>
+<text x="10" y="83" font-family="Arial" font-size="4">RoHS/REACH; certificate of conformance required; contact <<CONTACT>></text>
+<text x="10" y="90" font-family="Arial" font-size="4">ALL DIMENSIONS IN mm. First-article CMM report on every toleranced feature.</text>
+</svg>

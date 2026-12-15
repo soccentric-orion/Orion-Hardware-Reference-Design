@@ -1,0 +1,126 @@
+(footprint "SOIC-6"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "a5232d23-84cb-4de7-9b77-cce63511eb92")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "SOIC-6"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "83f63254-40aa-4f7d-bfd9-9a6966d33270")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0cb46fe0-d1c7-437d-9347-857f03f061d7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4889573f-55d4-471b-8d44-c76c493f794a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.35 -1.799999)
+		(end 2.35 1.799999)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "fd613e76-a5c3-49cf-9cb9-345127de4180")
+	)
+	(fp_rect
+		(start -2 -1.45)
+		(end 2 1.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8a1474e8-3436-4044-878e-1463f7c79f46")
+	)
+	(pad "1" smd rect
+		(at -1 -1.3)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d5798253-13f4-4b06-9de4-356b1eb53014")
+	)
+	(pad "2" smd rect
+		(at 0 -1.3)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "4b8b6181-e8f7-4a31-ab63-473e22bce34c")
+	)
+	(pad "3" smd rect
+		(at 1 -1.3)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "e27b37f5-defd-4932-a057-ecc9cac9233c")
+	)
+	(pad "4" smd rect
+		(at -1 1.3)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "74f7ccdf-5426-4132-868d-7c5b74383edd")
+	)
+	(pad "5" smd rect
+		(at 0 1.3)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "3cd6e5c0-e226-4824-9623-0c8502f76cf4")
+	)
+	(pad "6" smd rect
+		(at 1 1.3)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "c2bc3735-0ed7-424b-9ee3-cef77fdc19c1")
+	)
+	(embedded_fonts no)
+	(model "/work/build/kicad/lib/Orion.3dshapes/SOIC-6.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

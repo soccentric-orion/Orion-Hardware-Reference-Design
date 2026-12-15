@@ -1,0 +1,98 @@
+(footprint "CONN_TACT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "07400d69-4aff-4fe7-81ce-14c4695d52e2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "CONN_TACT"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "96572cfc-2a1b-4560-b851-d3ddde584bf5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4e8eee76-ede8-43d8-ba6d-a3ed6f63bc62")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6c5eab8a-4b18-4b7c-ab18-d806df6aeab6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3.15 -2.4)
+		(end 3.15 2.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "bdab23d4-61db-40b6-bef3-12baf286d7be")
+	)
+	(fp_rect
+		(start -3 -2.25)
+		(end 3 2.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a2bc3940-f085-4c41-949e-3c529a9c0958")
+	)
+	(pad "1" smd rect
+		(at -2 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "05616957-ab72-4e56-a0ab-7fe13195c6bc")
+	)
+	(pad "2" smd rect
+		(at 2 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "b977b5c3-9483-4642-9aa4-453b5230d1b7")
+	)
+	(embedded_fonts no)
+	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_TACT.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

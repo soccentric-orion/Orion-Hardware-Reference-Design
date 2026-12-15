@@ -1,0 +1,98 @@
+(footprint "IND-10x10"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "d0e4d0ff-3ec6-4b69-8956-3af54e26a501")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "IND-10x10"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ae2fd4d2-4ffd-4b81-8883-5e53aec9f355")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aed2fe6b-e6c8-4eb9-9d7b-582871437eb6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "19023e31-76ac-4975-9ca4-84bbda0f9e49")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -5.25 -7.25)
+		(end 5.25 7.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "3ef3ad66-9573-4d87-9f54-3cf2e1a29f64")
+	)
+	(fp_rect
+		(start -5 -7)
+		(end 5 7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c6f20516-6944-48de-aa2a-1919e006c820")
+	)
+	(pad "1" smd rect
+		(at -4.55 0)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "2fe9b924-fcaf-4a98-ab53-e7a25bc4d1d2")
+	)
+	(pad "2" smd rect
+		(at 4.55 0)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "5ed7bbc1-e661-47bb-b085-ab6e08f84d14")
+	)
+	(embedded_fonts no)
+	(model "/work/build/kicad/lib/Orion.3dshapes/IND-10x10.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

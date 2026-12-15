@@ -1,0 +1,10 @@
+class,target_impedance_ohm,max_intra_pair_skew_mm,max_length_mm,status
+DDR_40,40,0.25,120,constraint_enforced
+DDR_CA,80,1.0,120,constraint_enforced
+RGMII_50,50,1.0,100,constraint_enforced
+USB2_90,90,0.25,150,constraint_enforced
+DSI_100,100,0.10,100,constraint_enforced
+SDIO_50,50,2.0,100,constraint_enforced
+MDI_100,100,0.15,75,constraint_enforced
+QSPI_50,50,2.0,100,constraint_enforced
+ISO_FIELD,50,0.5,120,barrier keepout verified

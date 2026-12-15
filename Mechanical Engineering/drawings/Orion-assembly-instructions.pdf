@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1267 >>
+stream
+BT
+/F1 10 Tf
+36 806 Td
+(ORION rev-A ASSEMBLY INSTRUCTIONS) Tj
+0 -14 Td
+(1. Clean all parts; inspect bezel class-A face and glass.) Tj
+0 -14 Td
+(2. Bond display/PCAP/cover-glass sub-assembly into bezel with VHB 4991 frame + silicone bead.) Tj
+0 -14 Td
+(3. Fit panel gasket 3 x 6 mm into bezel rear groove \(compression 26.7 %, 25-35 %\).) Tj
+0 -14 Td
+(4. Fit mid-frame to bezel with 6x M3x6 screws; install 6 PEM SO-M3-5 standoffs.) Tj
+0 -14 Td
+(5. Place 6 thermal pads on pedestals \(30 % compression\) and fit M.2 pad on FULL.) Tj
+0 -14 Td
+(6. Mount PCB on 6 standoffs with M3x6 screws; serrated washers H1-H4, plain H5/H6, torque 0.6 N m.) Tj
+0 -14 Td
+(7. Route J_DSI / J_TP FPCs through mid-frame slot; connect J_BL, J_SPK, J_AUD, J_TAMP.) Tj
+0 -14 Td
+(8. Fit conductive gasket strip and rear cover with 8x M3x8 screws; torque 0.6 N m.) Tj
+0 -14 Td
+(9. Fit service door plate with 4x M2.5 captive screws; fit light pipes, speaker and antennas \(FULL\).) Tj
+0 -14 Td
+(10. Fit dust caps on J_ETH1/2, J_USBA, J_SVC and terminal plugs before IP20 use.) Tj
+0 -14 Td
+(11. Leak-test IP65 front on 3 first articles in 2 mm and 6 mm test panels \(IEC 60529\).) Tj
+0 -14 Td
+(12. Run 60-minute thermal stress test per docs/enclosure/thermal.md before die-cast tooling.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1630
+%%EOF

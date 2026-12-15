@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90mm" height="40mm" viewBox="0 0 90 40">
+<text x="10" y="20" font-family="Arial" font-size="4">TOP: RS-232 | CAN-FD 1-2 | RS-485 1-2 | DI 1-8 | DO 1-4 | AI 1-2 / AO 1-2</text>
+<text x="10" y="27" font-family="Arial" font-size="4">BOTTOM: 24 V DC ONLY | ENCODER | ETH1 | ETH2 | USB | SERVICE | RST | REC</text>
+<text x="10" y="34" font-family="Arial" font-size="4">LEDs: PWR (green) | SYS (red) | M4 (blue)</text>
+</svg>

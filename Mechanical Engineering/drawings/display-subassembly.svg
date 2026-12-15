@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<text x="10" y="20" font-family="Arial" font-size="4">ORION rev-A DISPLAY + PCAP + COVER GLASS SUB-ASSEMBLY (SUPPLIER DRAWING)</text>
+<text x="10" y="27" font-family="Arial" font-size="4">Cover glass 196.0 x 142.0 x 3.0 mm, chemically strengthened, DOL >= 30 um, CS >= 600 MPa</text>
+<text x="10" y="34" font-family="Arial" font-size="4">Black-ink border print with active-area window and front logo; optically bonded PCAP sensor</text>
+<text x="10" y="41" font-family="Arial" font-size="4">Display outline 165.0 x 100.0 x 5.5 mm; active area 154.2 x 85.9 mm</text>
+<text x="10" y="48" font-family="Arial" font-size="4">7.0 in TFT IPS 1024x600, MIPI DSI 2-lane, LED backlight >= 500 cd/m2 through glass</text>
+<text x="10" y="55" font-family="Arial" font-size="4">Operating temperature -20..+70 C; panel MPN/pinout fixed in EE docs/panel.md</text>
+<text x="10" y="62" font-family="Arial" font-size="4">FPC tail exits at board J_DSI (x 88, y 20); touch FPC at J_TP (x 120, y 20)</text>
+<text x="10" y="69" font-family="Arial" font-size="4">PCAP controller Goodix GT911 / Ilitek ILI2511 class; I2C address per docs/i2c-map.md</text>
+<text x="10" y="76" font-family="Arial" font-size="4">Tolerances: glass +/-0.2 mm; display outline +/-0.3 mm; FPC position +/-0.5 mm</text>
+<text x="10" y="83" font-family="Arial" font-size="4">Contact <<CONTACT>> for supplier drawing sign-off.</text>
+</svg>

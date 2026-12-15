@@ -1,0 +1,8 @@
+(version 1)
+# Orion rev-A custom design rules (EE section 11).
+# Board-edge copper clearance on the 24 V / isolated field domains; netclass
+# clearances cover the remaining copper spacing and route.py enforces the
+# 2.0 mm field-isolation barrier between the ISO and logic domains.
+(rule "copper_edge_high_voltage"
+  (constraint edge_clearance (min 0.8mm))
+  (condition "A.NetClass == 'PWR_HI' || A.NetClass == 'ISO_FIELD'"))

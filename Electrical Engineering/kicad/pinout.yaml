@@ -1,0 +1,1870 @@
+product: Orion
+revision: rev-A
+generated: '2026-12-10'
+connectors:
+  J_PWR:
+    ref: J1
+    description: ''
+    mpn: Phoenix Contact MSTBA 2,5/3-G-5,08 (1757271) + MSTB plug
+    footprint: Orion:CONN_TERM_3
+    pins:
+    - pin: '1'
+      net: 24V_IN
+      mpn: Phoenix Contact MSTBA 2,5/3-G-5,08 (1757271) + MSTB plug
+      footprint: Orion:CONN_TERM_3
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: Phoenix Contact MSTBA 2,5/3-G-5,08 (1757271) + MSTB plug
+      footprint: Orion:CONN_TERM_3
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: FE
+      mpn: Phoenix Contact MSTBA 2,5/3-G-5,08 (1757271) + MSTB plug
+      footprint: Orion:CONN_TERM_3
+      variant: ALL
+      dnp: false
+  J_232:
+    ref: J15
+    description: RS-232 terminal 5-pin
+    mpn: Phoenix Contact MC 1,5/ 5-G-3,5 + plug
+    footprint: Orion:CONN_TERM_5
+    pins:
+    - pin: '1'
+      net: RS232_TX
+      mpn: Phoenix Contact MC 1,5/ 5-G-3,5 + plug
+      footprint: Orion:CONN_TERM_5
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: RS232_RX
+      mpn: Phoenix Contact MC 1,5/ 5-G-3,5 + plug
+      footprint: Orion:CONN_TERM_5
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: RS232_RTS
+      mpn: Phoenix Contact MC 1,5/ 5-G-3,5 + plug
+      footprint: Orion:CONN_TERM_5
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: RS232_CTS
+      mpn: Phoenix Contact MC 1,5/ 5-G-3,5 + plug
+      footprint: Orion:CONN_TERM_5
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: Phoenix Contact MC 1,5/ 5-G-3,5 + plug
+      footprint: Orion:CONN_TERM_5
+      variant: ALL
+      dnp: false
+  J_CAN:
+    ref: J16
+    description: isolated CAN-FD 1-2 terminal
+    mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+    footprint: Orion:CONN_TERM_6
+    pins:
+    - pin: '1'
+      net: CAN1_H
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: CAN1_L
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND_ISO1
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: CAN2_H
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: CAN2_L
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND_ISO2
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+  J_485:
+    ref: J17
+    description: isolated RS-485 1-2 terminal
+    mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+    footprint: Orion:CONN_TERM_6
+    pins:
+    - pin: '1'
+      net: RS485_1A
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: RS485_1B
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND_ISO3
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: RS485_2A
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: RS485_2B
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND_ISO4
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+  J_DI:
+    ref: J18
+    description: 8-channel isolated DI terminal
+    mpn: Phoenix Contact MC 1,5/ 9-G-3,5 + plug
+    footprint: Orion:CONN_TERM_9
+    pins:
+    - pin: '1'
+      net: DI1
+      mpn: Phoenix Contact MC 1,5/ 9-G-3,5 + plug
+      footprint: Orion:CONN_TERM_9
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: DI2
+      mpn: Phoenix Contact MC 1,5/ 9-G-3,5 + plug
+      footprint: Orion:CONN_TERM_9
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: DI3
+      mpn: Phoenix Contact MC 1,5/ 9-G-3,5 + plug
+      footprint: Orion:CONN_TERM_9
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: DI4
+      mpn: Phoenix Contact MC 1,5/ 9-G-3,5 + plug
+      footprint: Orion:CONN_TERM_9
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: DI5
+      mpn: Phoenix Contact MC 1,5/ 9-G-3,5 + plug
+      footprint: Orion:CONN_TERM_9
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: DI6
+      mpn: Phoenix Contact MC 1,5/ 9-G-3,5 + plug
+      footprint: Orion:CONN_TERM_9
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: DI7
+      mpn: Phoenix Contact MC 1,5/ 9-G-3,5 + plug
+      footprint: Orion:CONN_TERM_9
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: DI8
+      mpn: Phoenix Contact MC 1,5/ 9-G-3,5 + plug
+      footprint: Orion:CONN_TERM_9
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND_FLD
+      mpn: Phoenix Contact MC 1,5/ 9-G-3,5 + plug
+      footprint: Orion:CONN_TERM_9
+      variant: ALL
+      dnp: false
+  J_DO:
+    ref: J19
+    description: 4-channel isolated DO terminal
+    mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+    footprint: Orion:CONN_TERM_6
+    pins:
+    - pin: '1'
+      net: DO1
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: DO2
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: DO3
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: DO4
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: 24V_IO_RAW
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND_FLD
+      mpn: Phoenix Contact MC 1,5/ 6-G-3,5 + plug
+      footprint: Orion:CONN_TERM_6
+      variant: ALL
+      dnp: false
+  J_AIO:
+    ref: J20
+    description: AI 1-2 / AO 1-2 terminal
+    mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+    footprint: Orion:CONN_TERM_8
+    pins:
+    - pin: '1'
+      net: AI1_IN
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: AI1_IN_N
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: AI2_IN
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: AI2_IN_N
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: AO1
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: AGND
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: AO2
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: AGND
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+  J_ENC:
+    ref: J21
+    description: RS-422 encoder terminal
+    mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+    footprint: Orion:CONN_TERM_8
+    pins:
+    - pin: '1'
+      net: ENC_A+
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: ENC_A-
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: ENC_B+
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: ENC_B-
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: ENC_Z+
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: ENC_Z-
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: 5V_ENC
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: Phoenix Contact MC 1,5/ 8-G-3,5 + plug
+      footprint: Orion:CONN_TERM_8
+      variant: ALL
+      dnp: false
+  J_ETH1:
+    ref: J6
+    description: GbE RJ45 magjack with LEDs (ETH1)
+    mpn: Wuerth 7499111121A
+    footprint: Orion:CONN_RJ45
+    pins:
+    - pin: '1'
+      net: ETH1_MDI0P
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: ETH1_MDI0N
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: ETH1_MDI1P
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: ETH1_MDI1N
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: ETH1_MDI2P
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: ETH1_MDI2N
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: ETH1_MDI3P
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: ETH1_MDI3N
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: +3V3P
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: ETH1_LED0_K
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: +3V3P
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: ETH1_LED1_K
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: GND
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: GND
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+  J_ETH2:
+    ref: J7
+    description: GbE RJ45 magjack with LAN7800 LEDs (ETH2)
+    mpn: Wuerth 7499111121A
+    footprint: Orion:CONN_RJ45
+    pins:
+    - pin: '1'
+      net: ETH2_MDI0P
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: ETH2_MDI0N
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: ETH2_MDI1P
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: ETH2_MDI1N
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: ETH2_MDI2P
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: ETH2_MDI2N
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: ETH2_MDI3P
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: ETH2_MDI3N
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: +3V3P
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: ETH2_LED0
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: +3V3P
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: ETH2_LED1
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: GND
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: GND
+      mpn: Wuerth 7499111121A
+      footprint: Orion:CONN_RJ45
+      variant: ALL
+      dnp: false
+  J_USBA:
+    ref: J9
+    description: dual stacked USB-A host
+    mpn: Wuerth 61400826021
+    footprint: Orion:CONN_USBA
+    pins:
+    - pin: '1'
+      net: VBUS_A1
+      mpn: Wuerth 61400826021
+      footprint: Orion:CONN_USBA
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: USBH_DN1_DM
+      mpn: Wuerth 61400826021
+      footprint: Orion:CONN_USBA
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: USBH_DN1_DP
+      mpn: Wuerth 61400826021
+      footprint: Orion:CONN_USBA
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: Wuerth 61400826021
+      footprint: Orion:CONN_USBA
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: VBUS_A2
+      mpn: Wuerth 61400826021
+      footprint: Orion:CONN_USBA
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: USBH_DN2_DM
+      mpn: Wuerth 61400826021
+      footprint: Orion:CONN_USBA
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: USBH_DN2_DP
+      mpn: Wuerth 61400826021
+      footprint: Orion:CONN_USBA
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: Wuerth 61400826021
+      footprint: Orion:CONN_USBA
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND
+      mpn: Wuerth 61400826021
+      footprint: Orion:CONN_USBA
+      variant: ALL
+      dnp: false
+  J_SVC:
+    ref: J8
+    description: service USB-C 2.0 (hub -> FT4232H + OTG DFU)
+    mpn: GCT USB4105-GF-A
+    footprint: Orion:CONN_USBC
+    pins:
+    - pin: '1'
+      net: VBUS_SVC
+      mpn: GCT USB4105-GF-A
+      footprint: Orion:CONN_USBC
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: SVC_UP_DP
+      mpn: GCT USB4105-GF-A
+      footprint: Orion:CONN_USBC
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: SVC_UP_DM
+      mpn: GCT USB4105-GF-A
+      footprint: Orion:CONN_USBC
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: GCT USB4105-GF-A
+      footprint: Orion:CONN_USBC
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: SVC_CC1
+      mpn: GCT USB4105-GF-A
+      footprint: Orion:CONN_USBC
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: SVC_CC2
+      mpn: GCT USB4105-GF-A
+      footprint: Orion:CONN_USBC
+      variant: ALL
+      dnp: false
+  SW_RST:
+    ref: SW2
+    description: right-angle reset button
+    mpn: C&K PTS645VH39-2
+    footprint: Orion:CONN_TACT
+    pins:
+    - pin: '1'
+      net: NRST
+      mpn: C&K PTS645VH39-2
+      footprint: Orion:CONN_TACT
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: C&K PTS645VH39-2
+      footprint: Orion:CONN_TACT
+      variant: ALL
+      dnp: false
+  SW_REC:
+    ref: SW3
+    description: right-angle recovery button
+    mpn: C&K PTS645VH39-2
+    footprint: Orion:CONN_TACT
+    pins:
+    - pin: '1'
+      net: REC_N
+      mpn: C&K PTS645VH39-2
+      footprint: Orion:CONN_TACT
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: C&K PTS645VH39-2
+      footprint: Orion:CONN_TACT
+      variant: ALL
+      dnp: false
+  SW_BOOT:
+    ref: SW1
+    description: 3-position BOOT DIP
+    mpn: C&K TDA03H0SB1
+    footprint: Orion:CONN_DIP3
+    pins:
+    - pin: '1'
+      net: BOOT0
+      mpn: C&K TDA03H0SB1
+      footprint: Orion:CONN_DIP3
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: BOOT1
+      mpn: C&K TDA03H0SB1
+      footprint: Orion:CONN_DIP3
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: BOOT2
+      mpn: C&K TDA03H0SB1
+      footprint: Orion:CONN_DIP3
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: +3V3P
+      mpn: C&K TDA03H0SB1
+      footprint: Orion:CONN_DIP3
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: +3V3P
+      mpn: C&K TDA03H0SB1
+      footprint: Orion:CONN_DIP3
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: +3V3P
+      mpn: C&K TDA03H0SB1
+      footprint: Orion:CONN_DIP3
+      variant: ALL
+      dnp: false
+  J_SIM:
+    ref: J25
+    description: nano-SIM push-push under service door
+    mpn: Molex 104224-0820
+    footprint: Orion:CONN_NANOSIM
+    pins:
+    - pin: '1'
+      net: SIM_VDD
+      mpn: Molex 104224-0820
+      footprint: Orion:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: SIM_RST
+      mpn: Molex 104224-0820
+      footprint: Orion:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: SIM_CLK
+      mpn: Molex 104224-0820
+      footprint: Orion:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: Molex 104224-0820
+      footprint: Orion:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: SIM_VDD
+      mpn: Molex 104224-0820
+      footprint: Orion:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: SIM_IO
+      mpn: Molex 104224-0820
+      footprint: Orion:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+  J_SD:
+    ref: J5
+    description: microSD push-push under service door
+    mpn: Hirose DM3AT-SF-PEJM5
+    footprint: Orion:CONN_MICROSD
+    pins:
+    - pin: '1'
+      net: SD_D0
+      mpn: Hirose DM3AT-SF-PEJM5
+      footprint: Orion:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: SD_D1
+      mpn: Hirose DM3AT-SF-PEJM5
+      footprint: Orion:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: SD_D2
+      mpn: Hirose DM3AT-SF-PEJM5
+      footprint: Orion:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: SD_D3
+      mpn: Hirose DM3AT-SF-PEJM5
+      footprint: Orion:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: SD_CLK
+      mpn: Hirose DM3AT-SF-PEJM5
+      footprint: Orion:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: SD_CMD
+      mpn: Hirose DM3AT-SF-PEJM5
+      footprint: Orion:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: Hirose DM3AT-SF-PEJM5
+      footprint: Orion:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: VDD_SD
+      mpn: Hirose DM3AT-SF-PEJM5
+      footprint: Orion:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: SD_CD
+      mpn: Hirose DM3AT-SF-PEJM5
+      footprint: Orion:CONN_MICROSD
+      variant: ALL
+      dnp: false
+  BT1:
+    ref: BT1
+    description: CR2032 RTC battery holder
+    mpn: Keystone 3034
+    footprint: Orion:BATT-CR2032
+    pins:
+    - pin: '1'
+      net: VBAT_COIN
+      mpn: Keystone 3034
+      footprint: Orion:BATT-CR2032
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: Keystone 3034
+      footprint: Orion:BATT-CR2032
+      variant: ALL
+      dnp: false
+  J_DSI:
+    ref: J10
+    description: 7-inch 1024x600 DSI panel FPC
+    mpn: Molex 505110-4091
+    footprint: Orion:CONN_DSI40
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: +3V3P
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: +5V
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: DSI_D0P
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: DSI_D0N
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: DSI_D1P
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: DSI_D1N
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: DSI_CLKP
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: DSI_CLKN
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: BL_VLED
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: BL_RET
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: BL_PWM
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: DISP_RST
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: DSI_TE
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '23'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '24'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '25'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '26'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '27'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '28'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '29'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '30'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '31'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '32'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '33'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '34'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '35'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '36'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '37'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '38'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '39'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+    - pin: '40'
+      net: GND
+      mpn: Molex 505110-4091
+      footprint: Orion:CONN_DSI40
+      variant: ALL
+      dnp: false
+  J_TP:
+    ref: J11
+    description: PCAP touch FPC 6-pin
+    mpn: Molex 505110-0691
+    footprint: Orion:CONN_TP6
+    pins:
+    - pin: '1'
+      net: +3V3P
+      mpn: Molex 505110-0691
+      footprint: Orion:CONN_TP6
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: I2C1_SCL
+      mpn: Molex 505110-0691
+      footprint: Orion:CONN_TP6
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: I2C1_SDA
+      mpn: Molex 505110-0691
+      footprint: Orion:CONN_TP6
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: TP_INT
+      mpn: Molex 505110-0691
+      footprint: Orion:CONN_TP6
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: TP_RST_N
+      mpn: Molex 505110-0691
+      footprint: Orion:CONN_TP6
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND
+      mpn: Molex 505110-0691
+      footprint: Orion:CONN_TP6
+      variant: ALL
+      dnp: false
+  J_BL:
+    ref: J12
+    description: backlight 2-pin
+    mpn: JST SM02B-GHS-TB
+    footprint: Orion:CONN_BL2
+    pins:
+    - pin: '1'
+      net: BL_VLED
+      mpn: JST SM02B-GHS-TB
+      footprint: Orion:CONN_BL2
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: BL_RET
+      mpn: JST SM02B-GHS-TB
+      footprint: Orion:CONN_BL2
+      variant: ALL
+      dnp: false
+  J_SPK:
+    ref: J13
+    description: 1 W speaker connector
+    mpn: JST SM02B-SRSS-TB
+    footprint: Orion:CONN_SPK2
+    pins:
+    - pin: '1'
+      net: SPK+
+      mpn: JST SM02B-SRSS-TB
+      footprint: Orion:CONN_SPK2
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: SPK-
+      mpn: JST SM02B-SRSS-TB
+      footprint: Orion:CONN_SPK2
+      variant: ALL
+      dnp: false
+  J_AUD:
+    ref: J14
+    description: internal mic/line 4-pin
+    mpn: JST SM04B-SRSS-TB
+    footprint: Orion:CONN_JST4
+    pins:
+    - pin: '1'
+      net: MIC_IN
+      mpn: JST SM04B-SRSS-TB
+      footprint: Orion:CONN_JST4
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: AGND
+      mpn: JST SM04B-SRSS-TB
+      footprint: Orion:CONN_JST4
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: LINE_OUT
+      mpn: JST SM04B-SRSS-TB
+      footprint: Orion:CONN_JST4
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: AGND
+      mpn: JST SM04B-SRSS-TB
+      footprint: Orion:CONN_JST4
+      variant: ALL
+      dnp: false
+  J_TAMP:
+    ref: J4
+    description: tamper input PC13
+    mpn: JST SM02B-SRSS-TB
+    footprint: Orion:CONN_TAMP2
+    pins:
+    - pin: '1'
+      net: TAMP_IN1
+      mpn: JST SM02B-SRSS-TB
+      footprint: Orion:CONN_TAMP2
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: JST SM02B-SRSS-TB
+      footprint: Orion:CONN_TAMP2
+      variant: ALL
+      dnp: false
+  J_CAM:
+    ref: J26
+    description: DCMI parallel camera FPC (FULL)
+    mpn: Molex 502598-2493
+    footprint: Orion:CONN_CAM24
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: +3V3P
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: I2C1_SCL
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: I2C1_SDA
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: CAM_PWDN
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: CAM_RST_N
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '8'
+      net: DCMI_PIXCLK
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '9'
+      net: DCMI_HSYNC
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '10'
+      net: DCMI_VSYNC
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '11'
+      net: GND
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '12'
+      net: DCMI_D0
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '13'
+      net: DCMI_D1
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '14'
+      net: DCMI_D2
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '15'
+      net: DCMI_D3
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '17'
+      net: DCMI_D4
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '18'
+      net: DCMI_D5
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '19'
+      net: DCMI_D6
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '20'
+      net: DCMI_D7
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '21'
+      net: GND
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '22'
+      net: GND
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '23'
+      net: GND
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+    - pin: '24'
+      net: GND
+      mpn: Molex 502598-2493
+      footprint: Orion:CONN_CAM24
+      variant: FULL
+      dnp: false
+  J_EXP:
+    ref: J22
+    description: J_EXP 2x10 1.27 mm expansion header
+    mpn: Samtec FTSH-110-01-L-DV-K
+    footprint: Orion:CONN_EXP20
+    pins:
+    - pin: '1'
+      net: +3V3P
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: +5V_EXP
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: PWM1
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: PWM2
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: PWM3
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: PWM4
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: I2C5_SCL
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: I2C5_SDA
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: SPI4_SCK
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: SPI4_MISO
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: SPI4_MOSI
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: SPI4_CS
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: M4_GPIO1
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: M4_GPIO2
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: GND
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: GND
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: GND
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: Samtec FTSH-110-01-L-DV-K
+      footprint: Orion:CONN_EXP20
+      variant: ALL
+      dnp: false
+  J_JTAG:
+    ref: J2
+    description: 10-pin Cortex JTAG/SWD header (DNP)
+    mpn: Samtec FTSH-105-01-L-DV-K
+    footprint: Orion:CONN_CORTEX10
+    pins:
+    - pin: '1'
+      net: +3V3P
+      mpn: Samtec FTSH-105-01-L-DV-K
+      footprint: Orion:CONN_CORTEX10
+      variant: ALL
+      dnp: true
+    - pin: '2'
+      net: JTMS-SWDIO
+      mpn: Samtec FTSH-105-01-L-DV-K
+      footprint: Orion:CONN_CORTEX10
+      variant: ALL
+      dnp: true
+    - pin: '3'
+      net: GND
+      mpn: Samtec FTSH-105-01-L-DV-K
+      footprint: Orion:CONN_CORTEX10
+      variant: ALL
+      dnp: true
+    - pin: '4'
+      net: JTCK-SWCLK
+      mpn: Samtec FTSH-105-01-L-DV-K
+      footprint: Orion:CONN_CORTEX10
+      variant: ALL
+      dnp: true
+    - pin: '5'
+      net: GND
+      mpn: Samtec FTSH-105-01-L-DV-K
+      footprint: Orion:CONN_CORTEX10
+      variant: ALL
+      dnp: true
+    - pin: '6'
+      net: JTDO-TRACESWO
+      mpn: Samtec FTSH-105-01-L-DV-K
+      footprint: Orion:CONN_CORTEX10
+      variant: ALL
+      dnp: true
+    - pin: '7'
+      net: JTAG_KEY
+      mpn: Samtec FTSH-105-01-L-DV-K
+      footprint: Orion:CONN_CORTEX10
+      variant: ALL
+      dnp: true
+    - pin: '8'
+      net: JTDI
+      mpn: Samtec FTSH-105-01-L-DV-K
+      footprint: Orion:CONN_CORTEX10
+      variant: ALL
+      dnp: true
+    - pin: '9'
+      net: GND
+      mpn: Samtec FTSH-105-01-L-DV-K
+      footprint: Orion:CONN_CORTEX10
+      variant: ALL
+      dnp: true
+    - pin: '10'
+      net: NRST
+      mpn: Samtec FTSH-105-01-L-DV-K
+      footprint: Orion:CONN_CORTEX10
+      variant: ALL
+      dnp: true
+  J_TC:
+    ref: J3
+    description: Tag-Connect TC2050 debug pads
+    mpn: Tag-Connect TC2050-IDC-NL
+    footprint: Orion:CONN_TC2050
+    pins:
+    - pin: '1'
+      net: +3V3P
+      mpn: Tag-Connect TC2050-IDC-NL
+      footprint: Orion:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: JTMS-SWDIO
+      mpn: Tag-Connect TC2050-IDC-NL
+      footprint: Orion:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: Tag-Connect TC2050-IDC-NL
+      footprint: Orion:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: JTCK-SWCLK
+      mpn: Tag-Connect TC2050-IDC-NL
+      footprint: Orion:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: Tag-Connect TC2050-IDC-NL
+      footprint: Orion:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: JTDO-TRACESWO
+      mpn: Tag-Connect TC2050-IDC-NL
+      footprint: Orion:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: JTAG_KEY
+      mpn: Tag-Connect TC2050-IDC-NL
+      footprint: Orion:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: JTDI
+      mpn: Tag-Connect TC2050-IDC-NL
+      footprint: Orion:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND
+      mpn: Tag-Connect TC2050-IDC-NL
+      footprint: Orion:CONN_TC2050
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: NRST
+      mpn: Tag-Connect TC2050-IDC-NL
+      footprint: Orion:CONN_TC2050
+      variant: ALL
+      dnp: false
+  J_M2:
+    ref: J23
+    description: M.2 B-key 3042 LTE socket
+    mpn: TE 2199230-4
+    footprint: Orion:CONN_M2
+    pins:
+    - pin: '1'
+      net: +3V3_LTE
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: +3V3_LTE
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: USBH_DN4_DP
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: USBH_DN4_DM
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '7'
+      net: SIM_CLK
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '8'
+      net: SIM_RST
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '9'
+      net: SIM_IO
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '10'
+      net: SIM_VDD
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '11'
+      net: M2_W_DISABLE_N
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '12'
+      net: M2_RESET_N
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '13'
+      net: M2_PWR_EN
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '14'
+      net: AIRPLANE_N
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '15'
+      net: M2_WAKE_N
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '17'
+      net: GND
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '18'
+      net: GND
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '21'
+      net: GND
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '22'
+      net: GND
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '23'
+      net: GND
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+    - pin: '24'
+      net: GND
+      mpn: TE 2199230-4
+      footprint: Orion:CONN_M2
+      variant: FULL
+      dnp: false
+  J_M2_SO:
+    ref: J24
+    description: M.2 standoff
+    mpn: PEM SMTSO-M2.5-4
+    footprint: Orion:M2_STANDOFF
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: PEM SMTSO-M2.5-4
+      footprint: Orion:M2_STANDOFF
+      variant: FULL
+      dnp: false
+  ANT_WIFI:
+    ref: X2
+    description: Wi-Fi U.FL antenna connector
+    mpn: Hirose U.FL-R-SMT-1(10)
+    footprint: Orion:CONN_UFL
+    pins:
+    - pin: '1'
+      net: ANT_WIFI_RF
+      mpn: Hirose U.FL-R-SMT-1(10)
+      footprint: Orion:CONN_UFL
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: Hirose U.FL-R-SMT-1(10)
+      footprint: Orion:CONN_UFL
+      variant: FULL
+      dnp: false
+  H1:
+    ref: H1
+    description: H1 mounting hole on GND_CHASSIS
+    mpn: M3
+    footprint: Orion:MountingHole_M3
+    pins:
+    - pin: '1'
+      net: GND_CHASSIS
+      mpn: M3
+      footprint: Orion:MountingHole_M3
+      variant: ALL
+      dnp: false
+  H2:
+    ref: H2
+    description: H2 mounting hole on GND_CHASSIS
+    mpn: M3
+    footprint: Orion:MountingHole_M3
+    pins:
+    - pin: '1'
+      net: GND_CHASSIS
+      mpn: M3
+      footprint: Orion:MountingHole_M3
+      variant: ALL
+      dnp: false
+  H3:
+    ref: H3
+    description: H3 mounting hole on GND_CHASSIS
+    mpn: M3
+    footprint: Orion:MountingHole_M3
+    pins:
+    - pin: '1'
+      net: GND_CHASSIS
+      mpn: M3
+      footprint: Orion:MountingHole_M3
+      variant: ALL
+      dnp: false
+  H4:
+    ref: H4
+    description: H4 mounting hole on GND_CHASSIS
+    mpn: M3
+    footprint: Orion:MountingHole_M3
+    pins:
+    - pin: '1'
+      net: GND_CHASSIS
+      mpn: M3
+      footprint: Orion:MountingHole_M3
+      variant: ALL
+      dnp: false
+  H5:
+    ref: H5
+    description: H5 mounting hole on GND
+    mpn: M3
+    footprint: Orion:MountingHole_M3
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: M3
+      footprint: Orion:MountingHole_M3
+      variant: ALL
+      dnp: false
+  H6:
+    ref: H6
+    description: H6 mounting hole on GND
+    mpn: M3
+    footprint: Orion:MountingHole_M3
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: M3
+      footprint: Orion:MountingHole_M3
+      variant: ALL
+      dnp: false

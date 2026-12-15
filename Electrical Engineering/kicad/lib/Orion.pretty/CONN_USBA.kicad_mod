@@ -1,0 +1,156 @@
+(footprint "CONN_USBA"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "f79ff01e-b246-46ce-b569-806a476ab92d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "CONN_USBA"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "a9a214a0-d23e-4633-85ff-48faaa62e0ee")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f3124bc6-db13-4c97-bf45-0fde1c185883")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2cfa561f-877c-4b81-aca3-b708e4f1d342")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -7.4 -8.65)
+		(end 7.4 8.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "24a6cb0b-f9d0-4c25-980b-2a4d4e52fbe9")
+	)
+	(fp_rect
+		(start -7.25 -8.5)
+		(end 7.25 8.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7727f6a2-6fa6-4150-81c1-e851d21f37b3")
+	)
+	(pad "1" thru_hole circle
+		(at -1.5 -5)
+		(size 0.55 0.55)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9185fc8c-9d82-4efb-9af5-61485519c851")
+	)
+	(pad "2" thru_hole circle
+		(at 1.5 -5)
+		(size 0.55 0.55)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3479d538-b3b7-4778-8629-930f414de0f0")
+	)
+	(pad "3" thru_hole circle
+		(at -1.5 -2.5)
+		(size 0.55 0.55)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "05e17b12-6774-4956-ab9c-2f219a95de06")
+	)
+	(pad "4" thru_hole circle
+		(at 1.5 -2.5)
+		(size 0.55 0.55)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "76f48251-15da-4d26-8cc1-ae9875bfcb4b")
+	)
+	(pad "5" thru_hole circle
+		(at -1.5 0)
+		(size 0.55 0.55)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2e2c8189-b5a3-4f77-a24c-449cde773eb7")
+	)
+	(pad "6" thru_hole circle
+		(at 1.5 0)
+		(size 0.55 0.55)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e33983fc-5b27-40e7-9e4f-c0da7ce3eee8")
+	)
+	(pad "7" thru_hole circle
+		(at -1.5 2.5)
+		(size 0.55 0.55)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8e505a2c-1888-48a1-90a9-c50aa9e61dea")
+	)
+	(pad "8" thru_hole circle
+		(at 1.5 2.5)
+		(size 0.55 0.55)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8352c1bb-78a4-4e5f-a6b6-ddb36a58fb2d")
+	)
+	(pad "9" thru_hole circle
+		(at -1.5 5)
+		(size 0.55 0.55)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "08ff6aa4-f9dd-4b4f-ac28-236ee4bde81c")
+	)
+	(embedded_fonts no)
+	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_USBA.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
