@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "9a74f8c0-72fe-4308-bbb9-85d6e9b84c2e")
+		(uuid "2d1ad174-f6b3-49af-b9da-361f8537c370")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "XTAL-4"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "a1d22dcc-3fd6-41d0-a4f1-1f3fdbb2b495")
+		(uuid "1e02614c-6659-413b-bae7-7e6acf0dc0e9")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e037fec4-5646-47ea-990f-10d031d82e4f")
+		(uuid "48f61bd7-a6e0-4089-9a6c-4d665f325b60")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "625dc446-da18-4171-82b9-98f3c21656bc")
+		(uuid "2dd0c0b3-81af-4557-92f6-771423cf8a26")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -98,7 +98,7 @@
 		(uuid "c5ac482e-9f2b-4ea1-a75b-1197522de283")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/XTAL-4.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/XTAL-4.step"
 		(offset
 			(xyz 0 0 0)
 		)

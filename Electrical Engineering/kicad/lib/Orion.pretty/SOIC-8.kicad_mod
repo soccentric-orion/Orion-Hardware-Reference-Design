@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "8d578524-360f-410a-be1d-d78560bd0478")
+		(uuid "37099180-5453-4dd1-8431-cb28f5d2b7dc")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SOIC-8"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "fe3c4485-da9e-47ab-bf21-3c045d80b751")
+		(uuid "8cd5dae2-655c-4969-9624-22c821ae6712")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "16661698-1e4f-4811-8173-851b0c453bae")
+		(uuid "8d853cc8-00fb-4fab-bee9-2873ddd7149f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7b1cd6c1-c9fa-4563-93cf-3df82be95933")
+		(uuid "3ea5da7c-686b-4f20-9419-eba56dd28f62")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -126,7 +126,7 @@
 		(uuid "dd92462a-3532-4466-88fe-8b4f129e4789")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/SOIC-8.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/SOIC-8.step"
 		(offset
 			(xyz 0 0 0)
 		)

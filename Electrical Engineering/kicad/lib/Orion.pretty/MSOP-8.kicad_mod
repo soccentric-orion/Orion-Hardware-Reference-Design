@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "569d04cd-883b-4d25-9ba4-d2dd9ba7d97a")
+		(uuid "acf0bd69-5751-42d2-b42e-ed3ef5b6143f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "MSOP-8"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "54722893-6cff-448d-9cd7-35f079e2dc97")
+		(uuid "616d7deb-4991-497d-85b0-c3c313cec020")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f75154b0-8cfa-476f-8090-250fbc30ac8d")
+		(uuid "e3954908-81d3-4e84-88f6-364d8156249c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "155410eb-3d7d-4754-ae84-d630b5121be0")
+		(uuid "4b037d96-1440-4283-af88-89789d608813")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -126,7 +126,7 @@
 		(uuid "0156c058-f8ab-4c2a-a23a-8e464be20b3e")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/MSOP-8.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/MSOP-8.step"
 		(offset
 			(xyz 0 0 0)
 		)

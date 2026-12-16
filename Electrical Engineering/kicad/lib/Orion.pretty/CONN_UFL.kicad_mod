@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "0e0bc956-8fc0-41b6-9335-f35404f32fb4")
+		(uuid "5b167531-04ca-46c8-a698-51b7766ce124")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_UFL"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "bcebfce8-d302-4955-97e5-acc092764d54")
+		(uuid "c51b01b3-5feb-4118-ac93-136c39649f71")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0d77447c-cedc-48b9-9186-7736cc638822")
+		(uuid "bab9a0c1-5cc7-491a-b402-83ad85801000")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2addd2b2-3a5f-4bbd-8743-61531ca9f14d")
+		(uuid "d1c936f8-c009-4c9f-9df6-90135a095521")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "19237eac-3f8f-4cc5-8899-21c79417ae3f")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_UFL.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_UFL.step"
 		(offset
 			(xyz 0 0 0)
 		)

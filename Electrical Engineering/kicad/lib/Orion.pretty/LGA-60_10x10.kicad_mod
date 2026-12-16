@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "491c1805-e707-490c-9d27-3eecd45fc2fc")
+		(uuid "259d4172-d7b5-401a-9838-a099df5375f8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "LGA-60_10x10"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "bb3360d4-d9ba-40ab-aba8-a7f7328c0af1")
+		(uuid "444eb055-6f77-4ffb-8d5f-5417b6a7b009")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "781237d2-edbb-4348-a627-4e77b6d3375a")
+		(uuid "72580c47-5a01-40ef-ba40-6a52117b30f7")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a2ec1b4c-672a-47d8-a55d-4304a1f3b14c")
+		(uuid "6614f026-8f0d-4d38-8ad0-f016df7d6709")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -350,7 +350,7 @@
 		(uuid "0d11f9f7-fa94-46fb-a16b-ce20f20fa3bd")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/LGA-60_10x10.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/LGA-60_10x10.step"
 		(offset
 			(xyz 0 0 0)
 		)

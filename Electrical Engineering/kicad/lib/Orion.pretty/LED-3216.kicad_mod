@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "edfbbeb6-8b09-474c-b28a-81eca0c312e4")
+		(uuid "72992cd9-a5c7-47de-abb4-38b28237d11f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "LED-3216"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "0fb9ff18-895e-4568-bf2b-69edd79daedd")
+		(uuid "e00087d7-bf0b-4449-8ce8-58613efc76f6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fcc72bd2-7a7a-4e42-90ce-745fef058017")
+		(uuid "19dcdfed-f532-4b8e-9e74-417a2e5164f4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bdce0760-08c6-47ca-8721-436267b673f1")
+		(uuid "3d4a41d1-bdb1-4500-856b-e588b5bb9eef")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "44c46d74-c36b-4f77-8e99-2cf0eca58c24")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/LED-3216.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/LED-3216.step"
 		(offset
 			(xyz 0 0 0)
 		)

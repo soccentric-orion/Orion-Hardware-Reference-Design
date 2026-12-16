@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "c2a8788f-f978-4aa0-8e5d-087f79c1a33b")
+		(uuid "38563fff-c2b3-4071-8b22-b64692cd6720")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_DIP3"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "4300adbf-8810-43a3-94bd-5d0b632a0cdf")
+		(uuid "75316e1f-824e-4ee8-8d93-f42599cda941")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "122957ed-27aa-405c-b484-39d6a2d87fa9")
+		(uuid "bd71bd5f-ce07-4cb0-bfcd-c2dc70bb2b34")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f09cb013-9b18-4529-b1d6-3f669f2a2b6d")
+		(uuid "1f19145b-f2a7-46f6-8804-2309eb4c7636")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -112,7 +112,7 @@
 		(uuid "708e2c42-928a-4b34-a845-e007359f032a")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_DIP3.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_DIP3.step"
 		(offset
 			(xyz 0 0 0)
 		)

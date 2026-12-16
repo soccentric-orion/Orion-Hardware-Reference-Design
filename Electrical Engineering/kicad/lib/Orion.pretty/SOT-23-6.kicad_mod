@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "cf54c95f-c268-4bce-a4e1-198b825c7ddf")
+		(uuid "ee6c5f30-baa5-4057-bac0-9df4e083265c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SOT-23-6"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "d31530a0-3ea8-4995-a20d-fc7a20a7ebab")
+		(uuid "a821cea1-187b-4666-b0b7-d35d223bb78c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "cd528266-be3c-4193-b9c8-aea3d51b054d")
+		(uuid "9476a1df-9c9f-4a18-8044-5a9399fc278e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4b70a1b7-de9c-4804-96d7-6c3d09898aa1")
+		(uuid "18f26066-0988-44ad-9777-4d339cc02f01")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -112,7 +112,7 @@
 		(uuid "4dfb3a4b-17a0-4e2b-9890-d86cb0aee50a")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/SOT-23-6.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/SOT-23-6.step"
 		(offset
 			(xyz 0 0 0)
 		)

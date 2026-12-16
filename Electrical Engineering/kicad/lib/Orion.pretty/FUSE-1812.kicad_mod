@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "716ee2f3-322c-44ff-b90e-b2283f8715c1")
+		(uuid "81fa42bb-f3cc-465b-a73d-8743c3bf1dcb")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "FUSE-1812"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "7a04f32f-e666-4c1e-a9f7-f9284b271d0d")
+		(uuid "0a938989-a0fe-4f6b-95c1-3d3ae104e5a7")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5c005b36-4d24-439c-bc9f-b1b14349df9a")
+		(uuid "eb85ec1a-a9c8-4d2f-bfdb-06ac93097c95")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "228f003f-8238-4047-85ef-cc6ff6a8433c")
+		(uuid "c1d43461-4fad-4953-9e0f-86eec7082eab")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "3d463432-63b2-48b1-8ce5-54112ca83713")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/FUSE-1812.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/FUSE-1812.step"
 		(offset
 			(xyz 0 0 0)
 		)

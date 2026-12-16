@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "5af06793-1ce1-4f89-82a8-da3636f7fb60")
+		(uuid "6a40d25f-c759-46c1-a815-39de978aa137")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_TP6"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "f3f2e36d-ade1-4811-925f-92748546c9b3")
+		(uuid "5ce9bd81-c75a-4cc6-bf3f-c2bc408d52d8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0a48e5d1-4b48-48bb-8c7a-4368433c43a0")
+		(uuid "528d309b-9e3e-4c20-8ace-5c88e05102fd")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "eb28e33a-e87b-47d9-a30f-485421c9a599")
+		(uuid "9c270107-46de-43e5-9353-1bbe493a2b4a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -112,7 +112,7 @@
 		(uuid "e5f241bc-5d0f-4c8f-a5ff-a69ab49781b8")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_TP6.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_TP6.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "f1275f29-f2b1-41ba-9591-6db665923cf9")
+		(uuid "3a034ddd-c424-458b-90cb-92243027b696")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_TC2050"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "505e4bc0-ace3-4f72-ad32-d23b533990ae")
+		(uuid "fac694d3-7ae4-45c2-9e50-83be5f579cc4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "53b85dfa-c22c-478d-9f44-13592a42cd87")
+		(uuid "db5d7ef9-6df9-4da7-97d8-76e7a1b0e1db")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e0d56be8-dabd-4756-8fff-477483937452")
+		(uuid "f5c63fa4-a26d-4ab7-a7ac-d5a7aef20125")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -140,7 +140,7 @@
 		(uuid "893d8a83-c663-4579-9103-b4aa19996e6b")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_TC2050.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_TC2050.step"
 		(offset
 			(xyz 0 0 0)
 		)

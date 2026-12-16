@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "6a3a81ae-53f3-4a25-9ad3-c2a69aa14c97")
+		(uuid "0a3947c3-2025-482a-9eba-8328b71b8dcb")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_CORTEX10"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "626c8bbc-5684-4193-bab4-82bdc1f019d9")
+		(uuid "e1924f67-3a3a-4f54-959f-93cca7e51b92")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ad97c3de-7d07-46b7-abd3-3442424b2f71")
+		(uuid "8312fc68-98c1-472d-a16f-43b452c4868c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d73f9546-dfef-4960-9175-574535591090")
+		(uuid "31f407f8-34a4-4018-b2e3-a288365f8fba")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -140,7 +140,7 @@
 		(uuid "1cdb4366-db55-47d2-8366-52122b34ed84")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_CORTEX10.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_CORTEX10.step"
 		(offset
 			(xyz 0 0 0)
 		)

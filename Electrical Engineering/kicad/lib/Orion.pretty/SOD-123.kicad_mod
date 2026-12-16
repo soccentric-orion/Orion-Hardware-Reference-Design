@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "ee578da6-ed5e-4cea-ae7e-399687aae5c4")
+		(uuid "b010ddcc-1d6b-4720-b5f4-9abc5a19890e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SOD-123"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "2cf04876-7b60-4ec0-804f-13daa87d7811")
+		(uuid "25c382d0-b46c-4652-9249-b1e30dabad2a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7d066319-1f13-49bb-802d-35d62eca434b")
+		(uuid "926c9560-f93f-4c7c-9a13-3d59e9a51eac")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "44c9f231-8ec8-4e02-aaa3-651f7878cb63")
+		(uuid "b68c5a14-badb-432f-8964-941ee441bfca")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "cfe6bf7b-a2d6-4b3e-acdf-376117eec423")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/SOD-123.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/SOD-123.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "b7697400-a4b9-46bc-bbbd-ee0d93dcf3a3")
+		(uuid "66dcd349-1596-4b0e-bea0-0f92d3f41736")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "BGA-96_9x13"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "cbaafa59-b1bd-4315-9020-958aaebb663c")
+		(uuid "1970641b-4175-4a5b-9e89-865c3805a4bd")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b4c1fde7-f515-4325-bd43-5427c91ffec5")
+		(uuid "5e554031-98be-44be-b1a6-c9a4029ac360")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a82d4b0a-fd23-4a39-a3be-43cbab875475")
+		(uuid "c9b1aa4c-3d80-4004-9df8-9ef3b5ebbef5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -646,7 +646,7 @@
 		(uuid "f3cb6164-260b-42d9-9d88-6ad2229899c3")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/BGA-96_9x13.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/BGA-96_9x13.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "bd67c078-59ab-4028-a8c9-3b368d55303f")
+		(uuid "1e68a037-6a89-4d8f-a4be-5be233c6da8f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "FERRITE-0603"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "5bbf105e-4f07-4a47-9008-501c7da36fbd")
+		(uuid "e11922cd-4662-4a63-81b4-c2820be09407")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9e505633-b72a-4651-b80c-1f104f3118b2")
+		(uuid "eed9d107-f37b-4389-9eee-32654438795d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d9c2404a-4527-44af-9dde-1b6ccefb641b")
+		(uuid "01d92200-d682-460e-aa06-334ffea59176")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "c92ad821-4865-47bf-8925-8a31b9501071")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/FERRITE-0603.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/FERRITE-0603.step"
 		(offset
 			(xyz 0 0 0)
 		)

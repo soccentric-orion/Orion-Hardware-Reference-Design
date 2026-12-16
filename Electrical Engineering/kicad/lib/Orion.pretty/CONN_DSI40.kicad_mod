@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "0aacf799-e05c-4f72-b38c-f7d478021ec8")
+		(uuid "7b6f528f-c34c-428e-920a-2379de0c0117")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_DSI40"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "4c45137c-f276-441c-89ba-cb67faef7fb7")
+		(uuid "1bd8de67-7049-4746-8fd4-5001982afb85")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b03e5f76-ff9c-412b-ba15-a0ced0e0515c")
+		(uuid "db4ccf05-d37e-4983-a73a-7b8888872aa5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "17e0927d-301b-4096-a6fd-d8cddcacecbd")
+		(uuid "5a3a91cb-10ac-48ea-992c-040f7c48ba5e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -350,7 +350,7 @@
 		(uuid "0e0ee7f3-bdb7-4121-848b-c8c1e37ad295")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_DSI40.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_DSI40.step"
 		(offset
 			(xyz 0 0 0)
 		)

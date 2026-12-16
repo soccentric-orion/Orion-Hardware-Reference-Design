@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "1ad8fc58-2ce9-474d-9eec-b4251f67bd50")
+		(uuid "6db5763f-5aac-4d9e-8e7a-3faf4292d6a3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "TestPoint_Pad_D1.0mm"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "9bf5b923-fae7-4a9c-831c-dcf1bdf0edc4")
+		(uuid "93d30714-6264-4671-9964-af80b5ff43fc")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5fad26b1-8045-4124-bd6d-d54d720d2643")
+		(uuid "83b63fa9-bbb8-4c05-bc7c-4d296f026f29")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "908fe2f0-867f-4f91-8a19-b2f5521373ac")
+		(uuid "bd10c892-b480-4355-92d8-79e0d9efbd74")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -76,7 +76,7 @@
 		(uuid "db048d81-0120-476c-88f7-bdb1a381df33")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/TestPoint_Pad_D1.0mm.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/TestPoint_Pad_D1.0mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

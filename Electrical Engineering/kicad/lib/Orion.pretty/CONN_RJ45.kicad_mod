@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "bbf98db7-cc4f-4706-9d79-1061becf1837")
+		(uuid "090cc759-2810-4299-ad8d-4257b4710673")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_RJ45"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "201034f3-41a6-4534-be2e-dad000bb4b5a")
+		(uuid "349bc641-4aed-443b-96ab-45d9d1037ab4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "81d2e263-dfdc-4c69-aba9-6a3dd30af6c7")
+		(uuid "3afd08ab-c23b-464f-a887-22a0849a7141")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9c1f1006-6c35-46ee-b830-babe9c2c54c9")
+		(uuid "47bb4421-3a76-4e4a-a820-5fe257f86282")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -182,7 +182,7 @@
 		(uuid "0fea6fa9-390c-4ff2-a692-f53d10a5a0a2")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_RJ45.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_RJ45.step"
 		(offset
 			(xyz 0 0 0)
 		)

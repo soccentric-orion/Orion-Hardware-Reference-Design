@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "a65e1c30-ac80-45fb-a54d-ae2c18b9a9ae")
+		(uuid "a6d881c9-d864-4a0b-945d-309c6881484e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SOIC-20W"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "5355c847-8bd4-4588-a157-1a54b9b4a2ba")
+		(uuid "8a0bc600-e142-4cc2-a2c3-142bb6953d0d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "54b7f6a3-81f0-4e9f-872d-6cf59d793eac")
+		(uuid "d8951332-cbfc-4bd0-9a83-f6cc9ffa466e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c36ef9e4-479f-4f35-bf58-f23cba0933e2")
+		(uuid "8eb9f71e-6d17-403a-9773-a627cabbbd32")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -210,7 +210,7 @@
 		(uuid "03286148-73d6-4f0d-9f1a-b3ffa6e44397")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/SOIC-20W.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/SOIC-20W.step"
 		(offset
 			(xyz 0 0 0)
 		)

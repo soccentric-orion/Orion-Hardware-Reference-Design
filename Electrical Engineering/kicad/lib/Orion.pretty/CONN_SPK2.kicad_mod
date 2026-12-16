@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "159d143b-b23f-458a-9717-393693e50a75")
+		(uuid "bd1dc6a3-3e16-48ca-966a-78514dc87e8d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_SPK2"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "283f9a3c-8375-499d-ace4-ede1f1c53c6d")
+		(uuid "39422823-9687-414b-bb76-87e3d2f06f05")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f0283c81-abe9-47a2-beee-443410e33f0a")
+		(uuid "aa2f035a-6316-4f66-8c89-e17d478fd938")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "62bd4c17-e8a0-4007-ac30-44b5d6b947b3")
+		(uuid "db05114d-a466-4658-ad7c-f407018979d6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "19438028-5781-4af2-9b13-4d08baf2e44b")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_SPK2.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_SPK2.step"
 		(offset
 			(xyz 0 0 0)
 		)

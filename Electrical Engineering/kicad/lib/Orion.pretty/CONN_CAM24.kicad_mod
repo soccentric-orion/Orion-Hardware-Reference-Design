@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "7b411167-afa2-4f8a-bbdd-8b9c2f52af55")
+		(uuid "49aca5ba-430e-42ee-aa44-a7d4542bf37d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_CAM24"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "b6999959-5070-4fba-b070-c69317507f9a")
+		(uuid "0243f5be-4b38-46ff-8da4-b1e1ca684889")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e81277cf-5efe-43d8-8b25-f238e9fbe627")
+		(uuid "f54a60c0-9ed9-4e51-94c2-6441cdc92acb")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7c415157-19da-45a8-bff8-ef20a5a22f55")
+		(uuid "bdf044e0-f725-4e26-b78a-224dc4a51fb1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -238,7 +238,7 @@
 		(uuid "4585c194-74a2-4fa0-9d90-a5e942e39257")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_CAM24.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_CAM24.step"
 		(offset
 			(xyz 0 0 0)
 		)

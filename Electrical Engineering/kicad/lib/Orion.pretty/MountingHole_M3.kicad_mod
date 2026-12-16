@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "fca6653d-079e-4c13-bf5b-dd25bf1fe38d")
+		(uuid "45706f22-4bdd-4895-b29b-254d405d8f37")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "MountingHole_M3"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "c1ca8fc4-791b-4d31-b8e2-93ce7f8cc4b1")
+		(uuid "45c855ef-c6ca-4db9-b776-4f0074b0c427")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9232cec8-2971-4d4a-ae85-3282187fe637")
+		(uuid "0d2b2a60-a5f2-4b6f-a676-edf4cfd34d2a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d1c5151d-eb12-4d75-b639-949af3e05e5b")
+		(uuid "2bcc3a33-ec40-4f01-bad4-08ee60560d7e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -78,7 +78,7 @@
 		(uuid "ed46c265-a2de-46af-be30-92aa4d7cfecd")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/MountingHole_M3.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/MountingHole_M3.step"
 		(offset
 			(xyz 0 0 0)
 		)

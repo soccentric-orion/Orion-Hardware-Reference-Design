@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "6a1ac06c-c24c-481f-baa4-c3a41366de1a")
+		(uuid "05e282a7-c881-4245-9cd8-0ae88e420950")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_JST4"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "6cfaf576-801f-4cbf-a737-30d2394f956f")
+		(uuid "10e435ec-a51e-4a40-a88c-e62fbcd1cdea")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "442c318d-3fe1-4525-a432-1cd74bb158d8")
+		(uuid "8a9ef213-17e7-4dd9-8c0d-acf8fb7e2153")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "34c7f5fd-6f58-42cb-92a0-ca1f7919eec1")
+		(uuid "81d23690-08a8-46e8-9e43-28e2a38ffcf1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -98,7 +98,7 @@
 		(uuid "b7867179-d114-4c5d-bfbe-fd2030f4a5c0")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_JST4.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_JST4.step"
 		(offset
 			(xyz 0 0 0)
 		)

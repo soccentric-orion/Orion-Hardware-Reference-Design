@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "bf912497-cca4-4854-b118-66e7d97b3f05")
+		(uuid "8bc11473-9220-4d44-b642-9f3b3ac296b1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_NANOSIM"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "ba4e3088-4938-4765-9646-94a6dd57f3ef")
+		(uuid "6fc51d14-0d6e-44a8-95c6-51e143a07258")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ea999bc8-0d36-440e-8b21-f7761f1a5792")
+		(uuid "01d62a07-926d-46aa-b8d8-77c21ca841a4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "36bec91a-d439-4bec-bcaa-d4dde04883ae")
+		(uuid "a8c3e8a0-5c2a-44b8-bdfe-c6adf39b81e1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -112,7 +112,7 @@
 		(uuid "0785673c-d2d1-49cf-b66e-8c25750a9a3a")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_NANOSIM.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_NANOSIM.step"
 		(offset
 			(xyz 0 0 0)
 		)

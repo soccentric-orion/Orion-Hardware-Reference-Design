@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "f63d0a75-e739-49e0-bc09-6026aa96631e")
+		(uuid "cbbdad5d-4f58-460c-ac29-ac80f9f6f10f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SMC"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "8251b54b-9faf-48c1-9bed-954a16942035")
+		(uuid "693b8ff0-dab8-493b-ade4-53e6155b1905")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "41bf914a-fa2a-4cb1-bc47-e7a0f935ebf4")
+		(uuid "6d6416ca-b4c0-44be-8e95-18eb739fef38")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1c9965f1-7aa5-4ef1-bf45-a65f772775ea")
+		(uuid "2b94b543-1235-4625-bc0c-9fedda2e0108")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "2a6d4f7f-fadf-45ba-8b28-f3885dc60db1")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/SMC.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/SMC.step"
 		(offset
 			(xyz 0 0 0)
 		)

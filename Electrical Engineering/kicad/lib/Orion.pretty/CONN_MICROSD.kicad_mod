@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "35827af1-9c4e-48d4-872d-b18db77c3fa3")
+		(uuid "c4abcf0c-8b90-467d-b664-63b4c707364d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_MICROSD"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "1cdfe962-0b21-4a68-bdac-151632b59d90")
+		(uuid "8c3c2db8-7914-4aaa-af5f-5734b01460d1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "06aaa989-e3f4-4e8b-b68e-0d86c1a79509")
+		(uuid "a17c4b10-46ae-44b7-8903-56d1ee82b23b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0ddff0d4-4aba-46dd-98f6-d987b49ccd10")
+		(uuid "33566c47-555d-4b27-9412-502f5dea63e1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -133,7 +133,7 @@
 		(uuid "e191bb63-462e-476b-aaec-4f835567d729")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_MICROSD.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_MICROSD.step"
 		(offset
 			(xyz 0 0 0)
 		)

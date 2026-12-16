@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "705cc9a5-4b66-417c-a067-611e59987aa2")
+		(uuid "c8802761-4ba6-404a-9346-8b5e5e828f1a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "BATT-CR2032"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "2a041f0f-442c-467e-a01d-7f03bc2a5c39")
+		(uuid "e0ea521f-95b9-4f10-a643-a9faffc91942")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1d797459-44a7-42b7-ab7b-9c15143a49d5")
+		(uuid "ab3a4bc4-388a-4c30-ae61-98597c30696e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c4878a59-ac68-4b08-a242-ba3546095eee")
+		(uuid "6a2bb5ad-cfa6-4da5-9749-b219ad879ec1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "e11dd572-95f8-4b09-b4c0-0f6793b99426")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/BATT-CR2032.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/BATT-CR2032.step"
 		(offset
 			(xyz 0 0 0)
 		)

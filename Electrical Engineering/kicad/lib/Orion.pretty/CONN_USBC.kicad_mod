@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "0f23b592-a0f8-4ac3-927e-27c35abe7321")
+		(uuid "164e805e-53e4-4879-a673-082495a95179")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_USBC"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "a3a8d7a2-2876-4e3e-b550-a4587c6b0cc8")
+		(uuid "efc9e324-ece6-4472-bc78-21cc4b29fba3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "439547e6-198f-4541-bb2d-078435aef0a6")
+		(uuid "c24dce31-201e-46fe-af87-735e5151b7cf")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "98c5e8b2-44aa-4d43-8f7a-13a886a10a33")
+		(uuid "c34c0e06-5fa1-420c-8950-205c543b1550")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -112,7 +112,7 @@
 		(uuid "7a9e6be4-a485-4141-8479-f8a3a392641e")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_USBC.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_USBC.step"
 		(offset
 			(xyz 0 0 0)
 		)

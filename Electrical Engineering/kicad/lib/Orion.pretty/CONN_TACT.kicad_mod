@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "07400d69-4aff-4fe7-81ce-14c4695d52e2")
+		(uuid "44a79d98-195e-4258-aa73-6351e0554d58")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_TACT"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "96572cfc-2a1b-4560-b851-d3ddde584bf5")
+		(uuid "a88d207a-80f5-46a5-988e-8de6202c901d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4e8eee76-ede8-43d8-ba6d-a3ed6f63bc62")
+		(uuid "acf36a83-4fec-4b36-896c-14a903b8ad86")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6c5eab8a-4b18-4b7c-ab18-d806df6aeab6")
+		(uuid "874e07ef-d5b4-4ed0-a870-2fa690768f50")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "b977b5c3-9483-4642-9aa4-453b5230d1b7")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_TACT.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_TACT.step"
 		(offset
 			(xyz 0 0 0)
 		)

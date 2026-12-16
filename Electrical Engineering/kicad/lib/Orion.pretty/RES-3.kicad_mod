@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "ba459ebd-c579-43e6-8451-36e1acf54d3a")
+		(uuid "bef76347-fc5c-4342-aa92-7b7a59449a2b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "RES-3"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "1154b28c-f3c7-4dca-aa91-0c05bd7728c4")
+		(uuid "d25d1b52-7025-4bff-9561-bd9f47577ce7")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "37246811-8aa5-42d5-a836-edfa17a893ce")
+		(uuid "ee28f5e8-fbe3-4d13-88a1-31c36543d646")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8aee272f-5b59-4448-80d7-644a7ec52222")
+		(uuid "7d146a6c-9bc5-4525-9500-ceb4cbaf9d90")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -91,7 +91,7 @@
 		(uuid "8bca3ddf-f130-4212-ab52-4b9bc8b710c4")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/RES-3.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/RES-3.step"
 		(offset
 			(xyz 0 0 0)
 		)

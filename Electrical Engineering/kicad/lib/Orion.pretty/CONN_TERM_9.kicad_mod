@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "3b04caa1-0e68-4942-bc7a-2fe6cd8508e7")
+		(uuid "efaaa264-8f34-43dd-9d47-e2ca1aebfcc4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_TERM_9"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "ea507432-86c7-4a0a-bd23-d91bad96a8d1")
+		(uuid "358cdb63-9f16-48cf-810c-9f7a0b14617a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "482b0268-990e-481f-9008-7b5c48f38d9e")
+		(uuid "ee2b43a7-6fe2-4164-9b76-2a9b2035b834")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "908fa599-4090-48cf-902f-848a55501571")
+		(uuid "d29693c7-e661-4cc1-ab70-83790d96ecf0")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -142,7 +142,7 @@
 		(uuid "d97e73ab-566a-4b51-895f-35c3f1b168c4")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_TERM_9.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_TERM_9.step"
 		(offset
 			(xyz 0 0 0)
 		)

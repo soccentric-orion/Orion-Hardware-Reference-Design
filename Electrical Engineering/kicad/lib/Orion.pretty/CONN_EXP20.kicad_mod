@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "10ad987e-8b2d-444b-bd5e-854f81f2c612")
+		(uuid "36b0a352-48fd-49b9-85a4-498a47901748")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_EXP20"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "9e562363-70cc-43ea-809a-05c88536ec23")
+		(uuid "3d2ecf8a-10dd-47e8-badb-c0dd2f8a7bdd")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "30732c68-93c5-41f4-b3cf-fcb1c8921801")
+		(uuid "d79e7f4d-4b8b-4254-8fdb-e3fd7868e326")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7545793c-cc99-454e-8336-a655704b4c15")
+		(uuid "8e84dd83-4499-41ed-8a1b-6469c1b1c30e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -210,7 +210,7 @@
 		(uuid "18c20cc0-a658-4c1d-b622-c3e445933191")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_EXP20.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_EXP20.step"
 		(offset
 			(xyz 0 0 0)
 		)

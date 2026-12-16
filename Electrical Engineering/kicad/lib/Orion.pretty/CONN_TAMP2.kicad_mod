@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "ea9f4381-d5bc-469f-ad16-6a3a690b186c")
+		(uuid "d1433543-3744-48bf-8656-2f905073d25c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_TAMP2"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "ec07ccd1-6b21-4dd5-b542-67ddfa24c408")
+		(uuid "d7243d0d-9bcc-44d6-bd58-e005b9b80d9d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e195525c-f5f1-4351-930b-ee3f03c3d2ef")
+		(uuid "2ad49abb-6efc-46af-9528-57caf23acac0")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "82ebd7e1-ea15-4db8-b29b-3b4d57b54072")
+		(uuid "ed8eaf61-e06f-48e8-91a5-3919f4b5e599")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "6f4f65b8-1f6e-4162-ab87-60678f8e8938")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_TAMP2.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_TAMP2.step"
 		(offset
 			(xyz 0 0 0)
 		)

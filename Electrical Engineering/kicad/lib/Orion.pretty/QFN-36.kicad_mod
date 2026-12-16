@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "f38f7b26-bfbb-494c-adaa-2a78fcc12324")
+		(uuid "ed01487d-b2bb-4f5d-b3c7-f30f49feed41")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "QFN-36"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "0ced3018-54a2-4c39-862c-5c65a51b4ae4")
+		(uuid "d8dcd19c-fe0a-43f9-a581-8e046347283e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6ac3c144-2f47-4ede-a4e3-ea2b4df103f3")
+		(uuid "a702ee7c-3b8e-4cd8-9106-5528451f2dbd")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6dba538c-a9cc-413c-b0e6-872ec04891b2")
+		(uuid "4f4718a8-2fce-4507-802a-e4f705d5cb5c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -322,7 +322,7 @@
 		(uuid "39ba6474-5518-4738-bff3-9cc6bc1c0365")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/QFN-36.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/QFN-36.step"
 		(offset
 			(xyz 0 0 0)
 		)

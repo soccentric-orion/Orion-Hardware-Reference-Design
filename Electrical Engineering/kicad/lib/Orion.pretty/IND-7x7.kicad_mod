@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "58db1fc3-2234-4743-a83e-de881ff9f3bf")
+		(uuid "176e1970-eed1-4acb-b182-036cc2eaaa77")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "IND-7x7"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "055bace6-7a39-4fa0-aa63-a0a0e638dea7")
+		(uuid "a16bc79e-3303-4c25-b4dd-8b7fe1a6edd7")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a3964b6a-7141-43c5-a4e8-f4db08cdfff7")
+		(uuid "d3773ed1-26d1-4ca1-b518-042b5f88fa2e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "19a6282d-bb98-4ff8-b5a8-2ef59f0da725")
+		(uuid "4278a8fc-3081-484f-ac18-dae299db232f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "03ddf5df-43e1-4d7d-b525-b5869fac3c1b")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/IND-7x7.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/IND-7x7.step"
 		(offset
 			(xyz 0 0 0)
 		)

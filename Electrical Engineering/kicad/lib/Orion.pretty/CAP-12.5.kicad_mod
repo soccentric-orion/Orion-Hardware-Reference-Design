@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "d36ca79f-2165-4178-a904-5c5a7116afb7")
+		(uuid "86734703-6f31-4a13-9b5d-7eb871fe1bb2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CAP-12.5"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "39d7585f-6a92-4a5e-b500-cb6abedef228")
+		(uuid "bc470323-a1bc-4f1e-895c-5879f2cb6d1d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "46953ae5-867a-45eb-8d9d-c1af7b711177")
+		(uuid "47612f5e-9b63-4ffd-a4fa-e61503933b1d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b218335c-b396-402f-b1d1-5904d7af267e")
+		(uuid "831aaf66-abd8-41af-acc6-5a3aef4b1984")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "3de28b4c-c65e-42a8-8501-aad6f1577b2b")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CAP-12.5.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CAP-12.5.step"
 		(offset
 			(xyz 0 0 0)
 		)

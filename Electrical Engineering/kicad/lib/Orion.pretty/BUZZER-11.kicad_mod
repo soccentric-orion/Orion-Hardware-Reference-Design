@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "f99a70c7-8907-40ed-be7c-7a443f8c0c45")
+		(uuid "67ccd4e7-630b-4f0d-a0e7-706ad110099c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "BUZZER-11"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "a81ee805-36a0-4bd4-b99a-3c9a6dbfa15b")
+		(uuid "025ff9d6-bcf0-4df3-b387-724bbdcc3ad5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "65f85fa9-fae4-49b2-97a0-bbaee2d6604d")
+		(uuid "53e98f71-7b4f-4075-86fb-58a5cd6714cb")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3f07c707-a1a3-4a1c-b411-3568cb16a163")
+		(uuid "296575a3-602f-4248-b908-109d36386c7b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "6bab72d6-22f5-40f6-aa5f-fe5f9cba4cf3")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/BUZZER-11.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/BUZZER-11.step"
 		(offset
 			(xyz 0 0 0)
 		)

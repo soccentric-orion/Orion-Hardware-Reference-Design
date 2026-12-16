@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "a50a1343-0a33-4921-9d7f-9e64ed910356")
+		(uuid "775f8ed9-5f6d-4e97-b476-27f705b3a776")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_BL2"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "9a381f6b-dc2d-41fb-8d7a-d4d61219469a")
+		(uuid "b8610edc-695f-4beb-8199-1685bbc5e2d2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "243bd84e-41eb-49d1-96d7-3cc214174c90")
+		(uuid "b2ede2de-9146-4bcc-8227-362525c56907")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "67ec8aff-c72f-45f3-b38f-cbe6b3ce751c")
+		(uuid "bd7d531b-441c-4477-9649-fe83362143cd")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "51db2e11-771f-4d23-8a56-5ea1c913320f")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Orion.3dshapes/CONN_BL2.step"
+	(model "/repo/platforms/orion/build/.work/kicad/lib/Orion.3dshapes/CONN_BL2.step"
 		(offset
 			(xyz 0 0 0)
 		)
